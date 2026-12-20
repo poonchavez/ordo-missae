@@ -1,0 +1,42 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  language: string;
+  riteLabel: string;
+  edition: string;
+  href: string;
+  index: string;
+}
+
+const { title, description, language, riteLabel, edition, href, index } =
+  Astro.props;
+---
+
+<article
+  class="book-card group"
+  data-book-card
+  data-search={`${title} ${description} ${language} ${riteLabel}`}
+>
+  <a class="book-card-link" href={href} aria-label={`Open ${title}`}>
+    <div class="book-cover" aria-hidden="true">
+      <div class="cover-rule"></div>
+      <span class="cover-index">{index}</span>
+      <span class="cover-cross">✣</span>
+      <span class="cover-name">{riteLabel}</span>
+      <span class="cover-title">{title}</span>
+      <span class="cover-edition">{edition}</span>
+    </div>
+    <div class="book-details">
+      <div class="book-meta">
+        <span class="eyebrow">{riteLabel}</span>
+        <span class="language-tag">{language}</span>
+      </div>
+      <h3>{title}</h3>
+      <p>{description}</p>
+      <span class="book-link">
+        Open book <span aria-hidden="true">↗</span>
+      </span>
+    </div>
+  </a>
+</article>

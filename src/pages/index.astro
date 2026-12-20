@@ -12,116 +12,23 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 ---
 
 <SiteLayout>
-  <div class="site-shell">
-    <header class="site-header">
-      <a class="wordmark" href={baseUrl} aria-label="Ordo Missae home">
-        <span class="wordmark-mark" aria-hidden="true">✣</span>
-        <span>Ordo Missae</span>
-      </a>
-      <nav class="header-nav" aria-label="Main navigation">
-        <a href="#collection">The collection</a>
-        <a href="#about">About</a>
-      </nav>
-    </header>
+  <main class="collection-section" aria-labelledby="collection-title">
+    <div class="section-heading">
+      <p class="eyebrow">The collection</p>
+      <h1 id="collection-title">Order of Holy Mass</h1>
+    </div>
 
-    <main>
-      <section class="hero" aria-labelledby="page-title">
-        <div class="hero-copy">
-          <p class="eyebrow hero-kicker">
-            A digital library of the Roman liturgy
-          </p>
-          <h1 id="page-title">The Order<br />of Holy Mass</h1>
-          <p class="hero-intro">
-            Explore the prayers and books of the Mass, gathered with care for
-            study, reference, and devotion.
-          </p>
-          <a class="hero-action" href="#collection">
-            Browse the books <span aria-hidden="true">↓</span>
-          </a>
-        </div>
-        <div class="hero-emblem" aria-hidden="true">
-          <div class="emblem-ring">
-            <span class="emblem-cross">✣</span>
-            <span class="emblem-top">AD MAIOREM DEI GLORIAM</span>
-            <span class="emblem-bottom">ORDO MISSAE</span>
-          </div>
-        </div>
-        <div class="hero-note">
-          <span class="note-rule"></span>
-          <span>For the greater glory of God</span>
-        </div>
-      </section>
-
-      <section class="collection-section" id="collection" aria-labelledby="collection-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">The library</p>
-            <h2 id="collection-title">Books of the Mass</h2>
-          </div>
-          <p class="section-intro">
-            Browse the available orders by rite and language.
-          </p>
-        </div>
-
-        <div class="collection-toolbar">
-          <div class="collection-count">
-            <span class="count-number">{String(books.length).padStart(2, "0")}</span>
-            <span>books in the collection</span>
-          </div>
-          <label class="search-field">
-            <span class="sr-only">Search books</span>
-            <span class="search-icon" aria-hidden="true">⌕</span>
-            <input
-              type="search"
-              placeholder="Search the collection"
-              autocomplete="off"
-              data-book-search
-            />
-          </label>
-        </div>
-
-        <div class="book-grid" data-book-grid>
-          {books.map((book, index) => (
-            <BookCard
-              title={book.data.title}
-              description={book.data.description}
-              language={book.data.language}
-              riteLabel={book.data.riteLabel}
-              edition={book.data.edition}
-              href={`${baseUrl}${book.collection}/${book.id}/`}
-              index={String(index + 1).padStart(2, "0")}
-            />
-          ))}
-        </div>
-        <p class="empty-state" data-empty-state hidden>
-          No books match your search. Try another title or language.
-        </p>
-      </section>
-
-      <section class="about-section" id="about">
-        <div class="about-symbol" aria-hidden="true">✣</div>
-        <div>
-          <p class="eyebrow">A living library</p>
-          <h2>Rooted in the prayer of the Church.</h2>
-        </div>
-        <p>
-          This collection is being built as a quiet, accessible place to
-          encounter the Order of Mass in its different languages and editions.
-        </p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <a class="wordmark footer-wordmark" href={baseUrl}>
-        <span class="wordmark-mark" aria-hidden="true">✣</span>
-        <span>Ordo Missae</span>
-      </a>
-      <span>A digital library of the Order of Holy Mass</span>
-      <a href="#page-title">Back to top ↑</a>
-    </footer>
-  </div>
+    <div class="book-grid">
+      {books.map((book, index) => (
+        <BookCard
+          title={book.data.title}
+          language={book.data.language}
+          riteLabel={book.data.riteLabel}
+          edition={book.data.edition}
+          href={`${baseUrl}${book.collection}/${book.id}/`}
+          index={String(index + 1).padStart(2, "0")}
+        />
+      ))}
+    </div>
+  </main>
 </SiteLayout>
-
-<script>
-  import "../scripts/catalog.js";
-</script>

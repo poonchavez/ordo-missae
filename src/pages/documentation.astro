@@ -1,0 +1,29 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+---
+
+<SiteLayout
+  title="Documentation — Ordo Missae"
+  description="How to read, edit, and build the Ordo Missae catalog."
+>
+  <main class="info-page">
+    <p class="eyebrow">Documentation</p>
+    <h1>Working with the collection</h1>
+    <h2>Book texts</h2>
+    <p>
+      Book content lives in <code>src/content/</code>, separated into
+      <code>novusordo-eng</code> and <code>novusordo-lat</code>. Each Markdown
+      file begins with metadata for its title, description, language, rite, and
+      edition.
+    </p>
+    <h2>Local development</h2>
+    <pre><code>npm install
+npm run dev</code></pre>
+    <h2>Build</h2>
+    <pre><code>npm run build</code></pre>
+    <p>
+      See the <a href="https://github.com/poonchavez/ordo-missae">source repository</a>
+      for the project code and contribution history.
+    </p>
+  </main>
+</SiteLayout>

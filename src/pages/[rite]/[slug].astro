@@ -22,34 +22,15 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 ---
 
 <SiteLayout title={`${book.data.title} — Ordo Missae`} description={book.data.description}>
-  <div class="site-shell">
-    <header class="site-header">
-      <a class="wordmark" href={baseUrl}>
-        <span class="wordmark-mark" aria-hidden="true">✣</span>
-        <span>Ordo Missae</span>
-      </a>
-      <nav class="header-nav" aria-label="Main navigation">
-        <a href={baseUrl}>The collection</a>
-      </nav>
-    </header>
-    <main class="book-page">
-      <a class="back-link" href={baseUrl}>← All books</a>
-      <div class="book-page-heading">
-        <p class="eyebrow">{book.data.riteLabel} · {book.data.language}</p>
-        <h1>{book.data.title}</h1>
-        <p>{book.data.description}</p>
-      </div>
-      <article class="book-text">
-        <Content />
-      </article>
-    </main>
-    <footer class="site-footer">
-      <a class="wordmark footer-wordmark" href={baseUrl}>
-        <span class="wordmark-mark" aria-hidden="true">✣</span>
-        <span>Ordo Missae</span>
-      </a>
-      <span>A digital library of the Order of Holy Mass</span>
-      <a href={baseUrl}>Back to collection ↑</a>
-    </footer>
-  </div>
+  <main class="book-page">
+    <a class="back-link" href={baseUrl}>← All books</a>
+    <div class="book-page-heading">
+      <p class="eyebrow">{book.data.riteLabel} · {book.data.language}</p>
+      <h1>{book.data.title}</h1>
+      <p>{book.data.description}</p>
+    </div>
+    <article class="book-text">
+      <Content />
+    </article>
+  </main>
 </SiteLayout>

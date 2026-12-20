@@ -6,12 +6,15 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 const englishBooks = await getCollection("novusordo-eng");
 const latinBooks = await getCollection("novusordo-lat");
 const books = [...englishBooks, ...latinBooks];
+const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 ---
 
 <SiteLayout>
   <div class="site-shell">
     <header class="site-header">
-      <a class="wordmark" href="/" aria-label="Ordo Missae home">
+      <a class="wordmark" href={baseUrl} aria-label="Ordo Missae home">
         <span class="wordmark-mark" aria-hidden="true">✣</span>
         <span>Ordo Missae</span>
       </a>
@@ -85,7 +88,7 @@ const books = [...englishBooks, ...latinBooks];
               language={book.data.language}
               riteLabel={book.data.riteLabel}
               edition={book.data.edition}
-              href={`/${book.collection}/${book.id}`}
+              href={`${baseUrl}${book.collection}/${book.id}/`}
               index={String(index + 1).padStart(2, "0")}
             />
           ))}
@@ -109,7 +112,7 @@ const books = [...englishBooks, ...latinBooks];
     </main>
 
     <footer class="site-footer">
-      <a class="wordmark footer-wordmark" href="/">
+      <a class="wordmark footer-wordmark" href={baseUrl}>
         <span class="wordmark-mark" aria-hidden="true">✣</span>
         <span>Ordo Missae</span>
       </a>

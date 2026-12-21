@@ -6,6 +6,15 @@ riteLabel: "Anglican Ordinariate Use"
 edition: ""
 ---
 
-## Mass text to be added
+# Introductory Rites
 
-The authorized Mass text for this edition will be added later.
+**V.**  In the name of the Father, ✠ and of the Son, and of the Holy Spirit.
+
+**R.**  Amen.
+
+**V.**  Almighty God, unto whom all hearts be open, all desires known, and
+from whom no secrets are hid: Cleanse the thoughts of our hearts
+by the inspiration of thy Holy Spirit, that we may perfectly love
+thee, and worthily magnify thy holy Name; through Christ our Lord.
+
+**R.**  Amen.

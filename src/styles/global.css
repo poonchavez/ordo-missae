@@ -312,7 +312,7 @@ input {
 .eyebrow {
   margin: 0;
   color: var(--red);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 10px;
   font-weight: 650;
   letter-spacing: 0.18em;
@@ -470,7 +470,7 @@ input {
 
 .cover-name,
 .cover-edition {
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 7px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -510,7 +510,7 @@ input {
   padding: 4px 7px;
   border: 1px solid var(--line);
   color: var(--muted);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 9px;
 }
 
@@ -527,7 +527,7 @@ input {
   gap: 8px;
   margin-top: 12px;
   color: var(--red);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 10px;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -578,7 +578,7 @@ input {
 
 .back-link {
   color: var(--red);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 11px;
 }
 

@@ -109,6 +109,8 @@ Lord.
 
 <br> 
 
+# Liturgy of the Eucharist
+
 ## Offertory
 
 **V.**  Blessed art thou, O Lord, God of all creation,

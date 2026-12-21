@@ -8,6 +8,10 @@ edition: "Latin edition"
 
 # Ritus Initiales
 
-**V.** In nómine Patris, et Fílii, et Spíritus Sancti.
+**V.**  In nómine Patris, et Fílii, et Spíritus Sancti.
 
-**R.** Amen.
+**R.**  Amen.
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.

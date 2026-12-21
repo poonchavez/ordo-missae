@@ -87,10 +87,167 @@ input {
 .header-nav {
   display: flex;
   flex-wrap: wrap;
+  order: 1;
   justify-content: flex-end;
   gap: 12px 30px;
   color: #656357;
   font-size: 12px;
+}
+
+.search-toggle {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  order: 2;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.search-toggle:hover {
+  border-color: var(--line);
+  color: var(--red);
+}
+
+.search-toggle svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 1.7;
+}
+
+.search-dialog {
+  width: min(560px, calc(100vw - 32px));
+  max-width: none;
+  max-height: min(80vh, 640px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 18px 48px rgb(46 35 25 / 22%);
+}
+
+.search-dialog::backdrop {
+  background: rgb(41 42 35 / 45%);
+  backdrop-filter: blur(2px);
+}
+
+.search-form {
+  padding: 24px;
+}
+
+.search-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.search-heading label {
+  font-size: 24px;
+}
+
+.search-close {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.search-controls {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.search-input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: #fffdf8;
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.search-submit {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--red);
+  background: var(--red);
+  color: #fffdf8;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+.search-close:hover {
+  color: var(--red);
+}
+
+.search-submit:hover {
+  background: transparent;
+  color: var(--red);
+}
+
+.search-status {
+  min-height: 1.4em;
+  margin: 14px 0 8px;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.search-results {
+  display: grid;
+  max-height: min(42vh, 340px);
+  gap: 6px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.search-results a {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: rgb(255 255 255 / 28%);
+}
+
+.search-results a:hover {
+  border-color: var(--gold);
+  color: var(--red);
+}
+
+.search-results a span {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
 }
 
 .menu-toggle {
@@ -172,6 +329,11 @@ input {
 
 .book-card-link:focus-visible,
 .header-nav a:focus-visible,
+.search-toggle:focus-visible,
+.search-close:focus-visible,
+.search-input:focus-visible,
+.search-submit:focus-visible,
+.search-results a:focus-visible,
 .menu-toggle:focus-visible,
 .footer-links a:focus-visible {
   outline: 2px solid var(--red);
@@ -642,13 +804,24 @@ input {
     display: grid;
     width: 42px;
     height: 42px;
-    margin-left: auto;
+    order: 3;
+    margin-left: 0;
     place-items: center;
     border: 1px solid var(--line);
     border-radius: 2px;
     background: transparent;
     color: var(--ink);
     cursor: pointer;
+  }
+
+  .search-toggle {
+    order: 2;
+    margin-left: auto;
+    border-color: var(--line);
+  }
+
+  .header-nav {
+    order: 4;
   }
 
   .menu-icon {
@@ -684,6 +857,22 @@ input {
 
   .header-nav a {
     padding: 12px;
+  }
+
+  .search-form {
+    padding: 18px;
+  }
+
+  .search-heading label {
+    font-size: 21px;
+  }
+
+  .search-controls {
+    flex-wrap: wrap;
+  }
+
+  .search-submit {
+    flex: 1 0 100%;
   }
 
   .wordmark {

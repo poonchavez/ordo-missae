@@ -10,6 +10,19 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     <span>Ordo Missæ</span>
   </a>
   <button
+    class="search-toggle"
+    type="button"
+    aria-label="Search this website"
+    aria-haspopup="dialog"
+    aria-controls="site-search"
+    data-search-toggle
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.8" cy="10.8" r="6.3"></circle>
+      <path d="m15.5 15.5 4.2 4.2"></path>
+    </svg>
+  </button>
+  <button
     class="menu-toggle"
     type="button"
     aria-label="Open navigation menu"
@@ -29,16 +42,98 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     <a href={`${baseUrl}documentation/`}>Documentation</a>
     <a href={`${baseUrl}contact/`}>Contact</a>
   </nav>
+  <dialog
+    class="search-dialog"
+    id="site-search"
+    aria-labelledby="search-title"
+    data-search-dialog
+    data-base-url={baseUrl}
+  >
+    <form class="search-form" role="search" data-search-form>
+      <div class="search-heading">
+        <label id="search-title" for="site-search-input">Search this website</label>
+        <button
+          class="search-close"
+          type="button"
+          aria-label="Close search"
+          data-search-close
+        >×</button>
+      </div>
+      <div class="search-controls">
+        <input
+          id="site-search-input"
+          class="search-input"
+          type="search"
+          name="q"
+          placeholder="Search pages and books"
+          autocomplete="off"
+          data-search-input
+        />
+        <button class="search-submit" type="submit">Search</button>
+      </div>
+      <p class="search-status" role="status" aria-live="polite" data-search-status>
+        Enter a word or phrase to search.
+      </p>
+      <ul class="search-results" data-search-results></ul>
+    </form>
+  </dialog>
 </header>
 
 <script>
+  type SearchDocument = {
+    title: string;
+    description: string;
+    href: string;
+    content: string;
+  };
+
+  const isSearchDocument = (value: unknown): value is SearchDocument =>
+    typeof value === "object" &&
+    value !== null &&
+    "title" in value &&
+    typeof value.title === "string" &&
+    "description" in value &&
+    typeof value.description === "string" &&
+    "href" in value &&
+    typeof value.href === "string" &&
+    "content" in value &&
+    typeof value.content === "string";
+
+  const isSearchDocumentList = (value: unknown): value is SearchDocument[] =>
+    Array.isArray(value) && value.every(isSearchDocument);
+
   const menuToggle = document.querySelector<HTMLButtonElement>("[data-menu-toggle]");
   const navigation = document.querySelector<HTMLElement>("#site-navigation");
+  const searchToggle = document.querySelector<HTMLButtonElement>("[data-search-toggle]");
+  const searchDialog = document.querySelector<HTMLDialogElement>("[data-search-dialog]");
+  const searchForm = document.querySelector<HTMLFormElement>("[data-search-form]");
+  const searchInput = document.querySelector<HTMLInputElement>("[data-search-input]");
+  const searchStatus = document.querySelector<HTMLElement>("[data-search-status]");
+  const searchResults = document.querySelector<HTMLUListElement>("[data-search-results]");
+  const searchClose = document.querySelector<HTMLButtonElement>("[data-search-close]");
   const siteHeader = menuToggle?.closest(".site-header");
 
-  if (!menuToggle || !navigation || !(siteHeader instanceof HTMLElement)) {
-    throw new Error("The mobile navigation controls could not be initialized.");
+  if (
+    !menuToggle ||
+    !navigation ||
+    !searchToggle ||
+    !searchDialog ||
+    !searchForm ||
+    !searchInput ||
+    !searchStatus ||
+    !searchResults ||
+    !searchClose ||
+    !(siteHeader instanceof HTMLElement)
+  ) {
+    throw new Error("The site navigation and search controls could not be initialized.");
   }
+
+  const baseUrl = searchDialog.dataset.baseUrl;
+  if (!baseUrl) {
+    throw new Error("The site search base URL is missing.");
+  }
+
+  let searchDocuments: SearchDocument[] | undefined;
 
   const setMenuOpen = (isOpen: boolean) => {
     menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -47,6 +142,72 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       isOpen ? "Close navigation menu" : "Open navigation menu",
     );
     siteHeader.toggleAttribute("data-menu-open", isOpen);
+  };
+
+  const loadSearchDocuments = async () => {
+    if (searchDocuments) {
+      return searchDocuments;
+    }
+
+    const response = await fetch(`${baseUrl}search-index.json`);
+    if (!response.ok) {
+      throw new Error(`Search index request failed with status ${response.status}.`);
+    }
+
+    const payload: unknown = await response.json();
+    if (!isSearchDocumentList(payload)) {
+      throw new Error("The search index has an invalid format.");
+    }
+
+    searchDocuments = payload;
+    return searchDocuments;
+  };
+
+  const findResults = (query: string) => {
+    const normalizedQuery = query.toLocaleLowerCase();
+    const terms = normalizedQuery.trim().split(/\s+/);
+    return (searchDocuments ?? [])
+      .filter((entry) => {
+        const searchableText =
+          `${entry.title} ${entry.description} ${entry.content}`.toLocaleLowerCase();
+        return terms.every((term) => searchableText.includes(term));
+      })
+      .sort((left, right) => {
+        const leftTitle = left.title.toLocaleLowerCase().includes(normalizedQuery);
+        const rightTitle = right.title.toLocaleLowerCase().includes(normalizedQuery);
+        return Number(rightTitle) - Number(leftTitle);
+      });
+  };
+
+  const renderResults = (query: string) => {
+    const matches = findResults(query);
+    searchResults.replaceChildren(
+      ...matches.slice(0, 10).map((match) => {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = `${baseUrl}${match.href}`;
+        link.textContent = match.title;
+        item.append(link);
+
+        if (match.description) {
+          const description = document.createElement("span");
+          description.textContent = match.description;
+          link.append(description);
+        }
+
+        return item;
+      }),
+    );
+
+    if (matches.length === 0) {
+      searchStatus.textContent = "No results found. Press Search or Enter to view the 404 page.";
+    } else if (matches.length > 10) {
+      searchStatus.textContent = `Showing 10 of ${matches.length} results.`;
+    } else {
+      searchStatus.textContent = `${matches.length} result${matches.length === 1 ? "" : "s"} found.`;
+    }
+
+    return matches;
   };
 
   menuToggle.addEventListener("click", () => {
@@ -65,11 +226,65 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     }
   });
 
+  searchToggle.addEventListener("click", () => {
+    setMenuOpen(false);
+    searchDialog.showModal();
+    searchInput.focus();
+
+    loadSearchDocuments()
+      .then(() => {
+        if (searchInput.value.trim()) {
+          renderResults(searchInput.value.trim());
+        }
+      })
+      .catch((error: unknown) => {
+        console.error("Unable to load the site search index.", error);
+        searchStatus.textContent = "Search is currently unavailable. Please try again later.";
+      });
+  });
+
+  searchClose.addEventListener("click", () => {
+    searchDialog.close();
+  });
+
+  searchInput.addEventListener("input", () => {
+    if (searchInput.value.trim() && searchDocuments) {
+      renderResults(searchInput.value.trim());
+    } else {
+      searchResults.replaceChildren();
+      searchStatus.textContent = "Enter a word or phrase to search.";
+    }
+  });
+
+  searchForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const query = searchInput.value.trim();
+    if (!query) {
+      searchInput.focus();
+      return;
+    }
+
+    try {
+      await loadSearchDocuments();
+      const matches = renderResults(query);
+      if (matches.length === 0) {
+        window.location.assign(`${baseUrl}404.html?search=${encodeURIComponent(query)}`);
+      }
+    } catch (error) {
+      console.error("Unable to search the site.", error);
+      searchStatus.textContent = "Search is currently unavailable. Please try again later.";
+    }
+  });
+
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
       setMenuOpen(false);
       menuToggle.focus();
     }
+  });
+
+  searchDialog.addEventListener("close", () => {
+    searchToggle.focus();
   });
 
   window.matchMedia("(min-width: 521px)").addEventListener("change", (event) => {

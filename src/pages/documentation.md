@@ -6,7 +6,7 @@ description: How to read, edit, and build the Ordo Missæ catalog.
 
 # Ordo Missæ
 
-A digital catalog of the Order of Holy Mass in the Latin-Western Rite, with English and Latin Novus Ordo collections. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
+A digital catalog and database of the Order of Holy Mass in the Latin-Western Rite, with English and Latin Novus Ordo collections. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
 
 ## Technology stack
 
@@ -18,7 +18,7 @@ A digital catalog of the Order of Holy Mass in the Latin-Western Rite, with Engl
 - **Node.js** and **npm** are used for development and production builds.
 - **Docker** and **nginx** can serve the built site as a container.
 
-## Requirements
+## Basic requirements
 
 Use Node.js **22.23.4 or newer** and npm.
 

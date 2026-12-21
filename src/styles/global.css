@@ -77,7 +77,6 @@ input {
   justify-content: flex-end;
   gap: 12px 30px;
   color: #656357;
-  font-family: Arial, sans-serif;
   font-size: 12px;
 }
 
@@ -326,7 +325,6 @@ input {
   padding: 20px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-family: Arial, sans-serif;
   font-size: 11px;
   text-align: center;
 }

@@ -48,7 +48,7 @@ edition: "English edition"
 
 **R.**  Amen.
 
-<hr>
+<br>
 
 # Liturgy of the Word
 
@@ -78,7 +78,7 @@ edition: "English edition"
 
 **I believe in one God, the Father almighty, maker of heaven and earth, of all things visible and invisible. And in one Lord Jesus Christ, the Only Begotten Son of God, born of the Father before all ages. God from God, Light from Light, true God from true God, begotten, not made, consubstantial with the Father; through him all things were made. For us men and for our salvation he came down from heaven, At the words that follow up to and including and became man, all bow. and by the Holy Spirit was incarnate of the Virgin Mary, and became man. For our sake he was crucified under Pontius Pilate, he suffered death and was buried, and rose again on the third day in accordance with the Scriptures. He ascended into heaven and is seated at the right hand of the Father. He will come again in glory to judge the living and the dead and his kingdom will have no end. And in the Holy Spirit, the Lord, the giver of life, who proceeds from the Father and the Son, who with the Father and the Son is adored and glorified, who has spoken through the prophets. And one, holy, catholic and apostolic Church. I confess one baptism for the forgiveness of sins and I look forward to the resurrection of the dead and the life of the world to come. Amen.**
 
-<hr>
+<br>
 
 # Liturgy of the Eucharist
 
@@ -86,13 +86,13 @@ edition: "English edition"
 
 **V.**  Blessed are you, Lord God of all creation, for through your goodness we have received the bread we offer you: fruit of the earth and work of human hands, it will become for us the bread of life.
 
-**R.**  Blessed bt God forever.
+**R.**  Blessed be God forever.
 
 *By the mystery of this water and wine may we come to share in the divinity of Christ who humbled himself to share in our humanity.*
 
 **V.**  Blessed are you, Lord God of all creation, for through your goodness we have received the wine we offer you: fruit of the vine and work of human hands it will become our spiritual drink.
 
-**R.**  Blessed bt God forever.
+**R.**  Blessed be God forever.
 
 *With humble spirit and contrite heart may we be accepted by you, O Lord, and may our sacrifice in your sight this day be pleasing to you, Lord God.*
 

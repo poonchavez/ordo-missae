@@ -80,3 +80,59 @@ Law and the Prophets.
 **R.**  Praise be to thee, O Christ.
 
 *Through the words of the Gospel may our sins be blotted out.*
+
+## Credo
+
+**I believe in one God, the Father Almighty, maker of heaven and earth, and of all things visible and invisible; And in one Lord Jesus Christ, the only-begotten Son of God, begotten of his Father before all worlds, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father; by whom all things were made; who for us men and for our salvation came down from heaven, and was incarnate by the Holy Ghost of the Virgin Mary, and was made man; and was crucified also for us under Pontius Pilate; he suffered and was buried; and the third day he rose again according to the Scriptures, and ascended into heaven, and sitteth on the right hand of the Father; and he shall come again, with glory, to judge both the quick and the dead; whose kingdom shall have no end. And I believe in the Holy Ghost the Lord, and Giver of Life, who proceedeth from the Father and the Son; who with the Father and the Son together is worshipped and glorified; who spake by the Prophets. And I believe one holy Catholic and Apostolic Church; I acknowledge one Baptism for the remission of sins; and I look for the resurrection of the dead, and the life of the world to come Amen.**
+
+## The Penitential Rite
+
+**V.**  Ye that do truly and earnestly repent you of your sins, and are in
+love and charity with your neighbours, and intend to lead a new
+life, following the commandments of God, and walking from
+henceforth in his holy ways: Draw near with faith, and make your
+humble confession to Almighty God, meekly kneeling upon your
+knees.
+
+**Almighty God, Father of our Lord Jesus Christ, maker of all things, judge of all men: We acknowledge and bewail our manifold sins and wickedness, which we from time to time most grievously have committed, by thought, word, and deed, against thy divine Majesty, provoking most justly thy wrath and indignation against us. We do earnestly repent, and are heartily sorry for these our misdoings; the remembrance of them is grievous unto us, the burden of them is intolerable. Have mercy upon us, have mercy upon us, most merciful Father; for thy Son our Lord Jesus Christ’s sake, forgive us all that is past; and grant that we may ever hereafter serve and please thee in newness of life, to the honour and glory of thy Name; through Jesus Christ our Lord. Amen.**
+
+**V.**  May Almighty God, our heavenly Father, who of his great mercy
+hath promised forgiveness of sins to all those who with hearty
+repentance and true faith turn unto him, have mercy on us, pardon
+and deliver us from all our sins, confirm and strengthen us in all
+goodness, and bring us to everlasting life; through Jesus Christ our
+Lord.
+
+**R.**  Amen.
+
+**V.**  Hear what comfortable words our Saviour Christ saith unto all who truly turn to him. Come unto me, all ye that travail and are heavy laden, and I will refresh you. God so loved the world, that he gave his only-begotten Son, to the end that all that believe in him should not perish, but have everlasting life.
+
+<br> 
+
+## Offertory
+
+**V.**  Blessed art thou, O Lord, God of all creation,
+for of thy bounty have we received this bread
+which we offer unto thee,
+fruit of the earth and the work of human hands:
+whence it shall become for us the bread of life.
+
+**R.**  Blessed be God forever.
+
+*By the mystery of this water and wine may we come to share in the divinity of Christ who humbled himself to share in our humanity.*
+
+**V.**  Blessed art thou, O Lord, God of all creation,
+for of thy bounty have we received this wine
+which we offer unto thee,
+fruit of the vine and the work of human hands:
+whence it shall become for us our spiritual drink.
+
+**R.**  Blessed be God forever.
+
+*With humble spirit and contrite heart may we be accepted by you, O Lord, and may our sacrifice in your sight this day be pleasing to you, Lord God.*
+
+*Wash me, O Lord, from my iniquity and cleanse me from my sin.*
+
+**V.**  Pray, brethern, that my sacrifice and yours may be acceptable to God, the  Father almighty.
+
+**R.**  May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church.

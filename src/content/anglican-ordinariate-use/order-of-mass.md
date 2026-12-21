@@ -215,3 +215,49 @@ DO THIS IN MEMORY OF ME.
 **V.**  The mystery of faith.
 
 **R.**  We proclaim thy death, O Lord, and profess thy Resurrection until thou come again.
+
+Wherefore, O Lord, we thy servants, and thy holy people also,
+remembering the blessed passion of the same Christ thy Son our
+Lord, as also his resurrection from the dead, and his glorious
+ascension into heaven; do offer unto thine excellent majesty of
+thine own gifts and bounty, the pure victim, the holy victim, the
+immaculate victim, the holy Bread of eternal life, and the Chalice of
+everlasting salvation.
+
+Vouchsafe to look upon them with a merciful and pleasant
+countenance; and to accept them, even as thou didst vouchsafe to
+accept the gifts of thy servant Abel the righteous, and the sacrifice
+of our patriarch Abraham; and the holy sacrifice, the immaculate
+victim, which thy high priest Melchisedech offered unto thee.
+
+We humbly beseech thee, Almighty God, command these offerings
+to be brought by the hands of thy holy Angel to thine altar on high,
+in sight of thy divine majesty; that all we who at this partaking of
+the altar shall receive the most sacred Body and Blood of thy Son, may be fulfilled with all heavenly benediction and grace. Through the same Christ, our Lord. Amen.
+
+Remember also, O Lord, thy servants and handmaids, who have gone before us sealed with the seal of faith, and who
+sleep the sleep of peace. To them, O Lord, and to all that rest in Christ, we beseech thee to
+grant the abode of refreshing, of light, and of peace. Through the same Christ, our Lord. Amen.
+
+To us sinners also, thy servants, who hope in the multitude of thy mercies, vouchsafe to grant some
+part and fellowship with thy holy Apostles and Martyrs; with John,
+Stephen, Matthias, Barnabas, Ignatius, Alexander, Marcellinus,
+Peter, Felicitas, Perpetua, Agatha, Lucy, Agnes, Cecilia, Anastasia
+and with all thy saints: within whose fellowship, we beseech thee,
+admit us, not weighing our merit, but granting us forgiveness; through Jesus Christ our Lord.
+
+Through whom, O Lord, thou dost
+ever create all these good things; dost sanctify, quicken, bless, and
+bestow them upon us.
+
+**V.**  By whom and with whom and in whom, to thee, O Father Almighty,
+in the unity of the Holy Spirit, be all honour and glory throughout all
+ages, world without end.
+
+**R.**  Amen.
+
+<br>
+
+# Communion Rite
+
+## Pater noster

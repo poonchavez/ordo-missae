@@ -553,6 +553,7 @@ input {
 
   .site-header {
     position: relative;
+    z-index: 20;
     flex-direction: row;
     align-items: center;
     gap: 12px;

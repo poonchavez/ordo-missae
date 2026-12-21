@@ -14,7 +14,7 @@ The collection is intended for reading and reference, and will grow as additiona
 
 # About the developer
 
-Chavez Poon is a UK-based Traditionalist Roman Catholic Lay Acolyte and Master of Ceremonies. He brings more than a decade of experience in liturgical and ceremonial service.
+Chavez Poon is a Hong Kong born and UK based young Traditionalist Roman Catholic Lay Acolyte and Master of Ceremonies. He brings more than a decade of experience in liturgical and ceremonial service, as well as the knowledge on the traditions of the sacred liturgy.
 
 His creative work spans independent filmmaking, video production, freelance writing, and social media content creation. He also works as a Production Assistant at EWTN Great Britain, contributing to a range of media projects through research, interviewing, filming, presenting, and video editing.
 

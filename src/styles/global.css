@@ -401,9 +401,14 @@ input {
 }
 
 .info-page p {
+  margin: 0 0 1.35rem;
   color: var(--muted);
   font-size: 16px;
-  line-height: 1.75;
+  line-height: 1.8;
+}
+
+.info-page > :last-child {
+  margin-bottom: 0;
 }
 
 .info-page a {

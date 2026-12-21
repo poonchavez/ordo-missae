@@ -38,4 +38,6 @@ docker build -t ordo-missae .
 docker run --rm -p 8080:80 ordo-missae
 ```
 
+## Live preview
+
 The site will be available at `http://localhost:8080`.

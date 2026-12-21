@@ -188,3 +188,30 @@ from us thy servants, and from thy whole family; order thou our
 days in thy peace, and bid us to be delivered from eternal
 damnation, and to be numbered in the fold of thine elect. Through the same Christ, our Lord. Amen.
 
+Vouchsafe, O God, we beseech thee, in all things to make this
+oblation blessed, approved, and accepted, a perfect and worthy
+offering; that it may become for us the Body and Blood of thy
+dearly beloved Son, our Lord Jesus Christ.
+
+Who the day before he suffered,
+took bread into his holy and venerable hands, and with eyes lifted up to heaven, unto thee, God, his almighty
+Father, giving thanks to thee, he blessed, broke and gave it to his
+disciples, saying:
+
+TAKE THIS, ALL OF YOU, AND EAT OF IT,
+FOR THIS IS MY BODY,
+WHICH WILL BE GIVEN UP FOR YOU.
+
+Likewise, after supper, taking also this goodly chalice into his holy and venerable hands,
+again giving thanks to thee, he blessed, and gave it to his disciples,
+saying:
+
+TAKE THIS, ALL OF YOU, AND DRINK FROM IT,
+FOR THIS IS THE CHALICE OF MY BLOOD,
+THE BLOOD OF THE NEW AND ETERNAL COVENANT,
+WHICH WILL BE POURED OUT FOR YOU AND FOR MANY FOR THE FORGIVENESS OF SINS.
+DO THIS IN MEMORY OF ME.
+
+**V.**  The mystery of faith.
+
+**R.**  We proclaim thy death, O Lord, and profess thy Resurrection until thou come again.

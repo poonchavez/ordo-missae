@@ -12,7 +12,7 @@ A digital catalog and database of the Order of Holy Mass in the Latin-Western Ri
 - **Node.js** and **npm** are used for development and production builds.
 - **Docker** and **nginx** can serve the built site as a container.
 
-## Basic requirements
+## Basic system requirements
 
 Use Node.js **22.23.4 or newer** and npm.
 

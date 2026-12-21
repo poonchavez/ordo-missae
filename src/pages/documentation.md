@@ -44,10 +44,10 @@ Changes to pages and styles appear as you work.
 Book files are organized by collection:
 
 - `src/content/novusordo-eng/` contains the English-Novus Ordo Ordinary of Mass.
-- `src/content/novusordo-lat/` contains the Latin-Novus Ordo Ordinary of Mass..
+- `src/content/novusordo-lat/` contains the Latin-Novus Ordo Ordinary of Mass.
 
 Add a `.md` or `.mdx` file to the appropriate directory. Each book needs
-frontmatter with the following fields:
+frontmatter with the following fields, for example:
 
 ```yaml
 ---

@@ -73,9 +73,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
         />
         <button class="search-submit" type="submit">Search</button>
       </div>
-      <p class="search-status" role="status" aria-live="polite" data-search-status>
-        Enter a word or phrase to search.
-      </p>
+      <p class="search-status" role="status" aria-live="polite" data-search-status hidden></p>
       <ul class="search-results" data-search-results></ul>
     </form>
   </dialog>
@@ -201,14 +199,6 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       }),
     );
 
-    if (matches.length === 0) {
-      searchStatus.textContent = "No results found. Press Search or Enter to view the 404 page.";
-    } else if (matches.length > 10) {
-      searchStatus.textContent = `Showing 10 of ${matches.length} results.`;
-    } else {
-      searchStatus.textContent = `${matches.length} result${matches.length === 1 ? "" : "s"} found.`;
-    }
-
     return matches;
   };
 
@@ -230,6 +220,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 
   searchToggle.addEventListener("click", () => {
     setMenuOpen(false);
+    searchStatus.hidden = true;
+    searchStatus.textContent = "";
     searchDialog.showModal();
     searchInput.focus();
 
@@ -242,6 +234,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       .catch((error: unknown) => {
         console.error("Unable to load the site search index.", error);
         searchStatus.textContent = "Search is currently unavailable. Please try again later.";
+        searchStatus.hidden = false;
       });
   });
 
@@ -254,7 +247,6 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       renderResults(searchInput.value.trim());
     } else {
       searchResults.replaceChildren();
-      searchStatus.textContent = "Enter a word or phrase to search.";
     }
   });
 
@@ -266,6 +258,9 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
       return;
     }
 
+    searchStatus.hidden = true;
+    searchStatus.textContent = "";
+
     try {
       await loadSearchDocuments();
       const matches = renderResults(query);
@@ -275,6 +270,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     } catch (error) {
       console.error("Unable to search the site.", error);
       searchStatus.textContent = "Search is currently unavailable. Please try again later.";
+      searchStatus.hidden = false;
     }
   });
 

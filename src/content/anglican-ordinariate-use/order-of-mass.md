@@ -296,3 +296,53 @@ God, world without end.
 **R.**  Therefore let us keep the feast.
 
 **O Lamb of God, that takest away the sins of the world, have mercy upon us. O Lamb of God, that takest away the sins of the world, have mercy upon us. O Lamb of God, that takest away the sins of the world, grant us thy peace.**
+
+**We do not presume to come to this thy Table, O merciful Lord, trusting in our own righteousness, but in thy manifold and great mercies. We are not worthy so much as to gather up the crumbs under thy Table. But thou art the same Lord whose property is always to have mercy. Grant us therefore, gracious Lord, so to eat the flesh of thy dear Son Jesus Christ, and to drink his blood, that our sinful bodies may be made clean by his body, and our souls washed through his most precious blood, and that we may evermore dwell in him, and he in us. Amen.**
+
+**V.**  Behold the Lamb of God, behold him that taketh away the sins of
+the world. Blessed are those who are called to the Supper of the
+Lamb.
+
+**R.**  Lord, I am not worthy that thou shouldest come under my
+roof, but speak the word only, and my soul shall be healed. 
+
+*The Body of our Lord Jesus Christ, which was given for me,
+preserve my body and soul unto everlasting life. Amen.*
+
+*The Blood of our Lord Jesus Christ, which was given for me,
+preserve my body and soul unto everlasting life. Amen.*
+
+## Communion
+
+**V.**  The Body of Christ.
+
+**R.**  Amen.
+
+## Postcommunion
+
+*Grant, O Lord, that what we have taken with our mouths we may receive with a pure heart; and from a temporal gift may it become to us an everlasting remedy.*
+
+**Almighty and everliving God, we most heartily thank thee for that thou dost feed us, in these holy mysteries, with the spiritual food of the most precious Body and Blood of thy Son our Saviour Jesus Christ; and dost assure us thereby of thy favour and goodness towards us; and that we are very members incorporate in the mystical body of thy Son, the blessed company of all faithful people; and are also heirs, through hope, of thy everlasting kingdom, by the merits of the most precious death and passion of thy dear Son. And we humbly beseech thee, O heavenly Father, so to assist us with thy grace, that we may continue in that holy fellowship, and do all such good works as thou hast prepared for us to walk in; through Jesus Christ our Lord, to whom, with thee and the Holy Spirit, be all honour and glory, world without end. Amen.**
+
+**V.**  Let us pray.
+
+**R.**  Amen.
+
+<br>
+
+# Concluding Rite
+
+**V.**  The Lord be with you.
+
+**R.**  And with thy spirit.
+
+**V.**  The peace of God, which passeth all understanding, keep your
+hearts and minds in the knowledge and love of God, and of his Son
+Jesus Christ our Lord; and the blessing  of God Almighty, the Father, the Son, and the
+Holy Spirit, be amongst you, and remain with you always.
+
+**R.**  Amen.
+
+**V.**  Go forth in peace.
+
+**R.**  Thanks be to God

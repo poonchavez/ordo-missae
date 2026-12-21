@@ -1,6 +1,6 @@
 # Ordo Missæ
 
-A digital catalog and database of the Order of Holy Mass in the Latin-Western Rite, with English and Latin Novus Ordo collections. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
+A digital catalog and database of the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
 
 ## Technology stack
 

@@ -8,6 +8,23 @@ description: How to read, edit, and build the Ordo Missæ catalog.
 
 A digital catalog and database of the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
 
+<nav class="docs-toc" aria-label="Table of contents">
+  <p class="docs-toc-heading">On this page</p>
+  <ul>
+    <li><a href="#technology-stack">Technology stack</a></li>
+    <li><a href="#basic-system-requirements">Basic system requirements</a></li>
+    <li><a href="#getting-started">Getting started</a></li>
+    <li><a href="#adding-or-editing-book-content">Adding or editing book content</a></li>
+    <li><a href="#project-structure">Project structure</a></li>
+    <li><a href="#commands">Commands</a></li>
+    <li><a href="#readme-synchronization">README synchronization</a></li>
+    <li><a href="#docker">Docker</a></li>
+    <li><a href="#cloudflare-pages-deployment">Cloudflare Pages deployment</a></li>
+    <li><a href="#github-pages-workflow">GitHub Pages workflow</a></li>
+    <li><a href="#license">License</a></li>
+  </ul>
+</nav>
+
 ## Technology stack
 
 - **Astro** generates the static pages and manages the content collections.

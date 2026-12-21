@@ -1,6 +1,6 @@
 ---
 title: "Order of Mass"
-description: "The Ordinary of the Mass in English, arranged for prayer and reference."
+description: "The Ordinary of the Mass in English Novus Ordo, arranged for prayer and reference."
 language: "English"
 riteLabel: "Novus Ordo"
 edition: "English edition"
@@ -15,6 +15,8 @@ edition: "English edition"
 **V.**  The Lord be with you.
 
 **R.**  And with your spirit.
+
+## Confíteor 
 
 **V.**  Brethren, let us acknowledge our sins, that we may prepare ourselves to celebrate the sacred mysteries.
 
@@ -51,6 +53,8 @@ edition: "English edition"
 <br>
 
 # Liturgy of the Word
+
+## Reading
 
 **V.**  The Word of the Lord.
 
@@ -101,3 +105,139 @@ edition: "English edition"
 **V.**  Pray, brethern, that my sacrifice and yours may be acceptable to God, the almighty Father.
 
 **R.**  May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church.
+
+## Preface
+
+**V.**  The Lord be with you.
+
+**R.**  And with your spirit.
+
+**V.**  Lift up your hearts.
+
+**R.**  We lift them up to the Lord.
+
+**V.**  Let us give thanks to the Lord our God.
+
+**R.**  It is right and just.
+
+## Sanctus
+
+**Holy, Holy, Holy Lord God of hosts. Heaven and earth are full of your glory. Hosanna in the highest. Blessed is he who comes in the name of the Lord. Hosanna in the highest.**
+
+<br>
+
+# Eucharistic Prayer
+
+To you, therefore, most merciful Father, we make humble prayer and petition through Jesus Christ, your Son, our Lord: that you accept and bless ✠ these gifts, these offerings, these holy and unblemished sacrifices, which we offer you first of all for your holy catholic Church. Be pleased to grant her peace, to guard, unite and govern her throughout the whole world, together with your servant Leo our Pope and N. our Bishop, and all those who, holding to the truth, hand on the catholic and apostolic faith.
+
+Remember, Lord, your servants, and all gathered here, whose faith and devotion are known to you. For them and all who are dear to them we offer you this sacrifice of praise or they offer it for themselves and all who are dear to them, for the redemption of their souls, in hope of health and well-being, and fulfilling their vows to you, the eternal God, living and true.
+
+In communion with those whose memory we venerate, especially the glorious ever-Virgin Mary, Mother of our God and Lord, Jesus Christ, and blessed Joseph, Spouse of the same Virgin, your blessed Apostles and Martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Jude: Linus, Cletus, Clement, Sixtus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian and all your Saints: through their merits and prayers, grant that in all things we may be defended by your protecting help. Through Christ our Lord. Amen.
+
+Therefore, Lord, we pray: graciously accept this oblation of our service, that of your whole family; order our days in your peace, and command that we be delivered from eternal damnation and counted among the flock of those you have chosen. Through Christ our Lord. Amen.
+
+On the day before he was to suffer, he took bread in his holy and venerable hands, and with eyes raised to heaven to you, O God, his almighty Father, giving you thanks he said the blessing, broke the bread and gave it to his disciples, saying:
+
+TAKE THIS, ALL OF YOU, AND EAT OF IT,
+FOR THIS IS MY BODY,
+WHICH WILL BE GIVEN UP FOR YOU.
+
+In a similar way, when supper was ended, he took this precious chalice in his holy and venerable hands, and once more giving you thanks, he said the blessing and gave the chalice to his disciples, saying:
+
+TAKE THIS, ALL OF YOU, AND DRINK FROM IT,
+FOR THIS IS THE CHALICE OF MY BLOOD,
+THE BLOOD OF THE NEW AND ETERNAL COVENANT,
+WHICH WILL BE POURED OUT FOR YOU AND FOR MANY FOR THE FORGIVENESS OF SINS.
+DO THIS IN MEMORY OF ME.
+
+**V.**  The mystery of faith.
+
+**R.**  We proclaim your death, O Lord, and profess your Resurrection until you come again.
+
+Therefore, O Lord, as we celebrate the memorial of the blessed Passion, the Resurrection from the dead, and the glorious Ascension into heaven of Christ, your Son, our Lord, we, your servants and your holy people, offer to your glorious majesty from the gifts that you have given us, this pure victim, this holy victim, this spotless victim, the holy Bread of eternal life and the Chalice of everlasting salvation.
+
+Be pleased to look upon them with serene and kindly countenance, and to accept them, as you were pleased to accept the gifts of your servant Abel the just, the sacrifice of Abraham, our father in faith, and the offering of your high priest Melchizedek, a holy sacrifice, a spotless victim.
+
+In humble prayer we ask you, almighty God: command that these gifts be borne by the hands of your holy Angel to your altar on high in the sight of your divine majesty, so that all of us who through this participation at the altar receive the most holy Body and Blood of your Son He stands upright again and signs himself with the Sign of the Cross, saying: may be filled with every grace and heavenly blessing. Through Christ our Lord. Amen.
+
+Remember also, Lord, your servants, who have gone before us with the sign of faith and rest in the sleep of peace. Grant them, O Lord, we pray, and all who sleep in Christ, a place of refreshment, light and peace. Through Christ our Lord. Amen.
+
+To us, also, your servants, who through sinners, hope in your abundant mercies, graciously grant some share and fellowship with your holy Apostles and Martyrs: with John the Baptist, Stephen, Matthias, Barnabas, Ignatius, Alexander, Marcellinus, Peter, Felicity, Perpetua, Agatha, Lucy, Agnes, Cecilia, Anastasia and all your Saints: admit us, we beseech you, into their company, not weighing our merits, but granting us your pardon, through Christ our Lord.
+
+Through whom you continue to create all these good things, O Lord; you sanctify them, fill them with life, bless them, and bestow them upon us.
+
+**V.**  Through him, and with him, and in him, to you, O God, almighty Father, in the unity of the Holy Spirit, all glory and honour is yours, forever and ever.
+
+**R.**  Amen.
+
+<br>
+
+# Communion Rite
+
+## Pater noster
+
+**V.**  At the Saviour's command and formed by divine teaching, we dare to say:
+
+**Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil.**
+
+**V.**  Deliver us, Lord, we pray, from every evil, graciously grant peace in our days, that, by the help of your mercy, we may be always free from sin and safe from all distress, as we await the blessed hope and the coming of our Saviour, Jesus Christ.
+
+**R.**  For the kingdom, the power and the glory are yours now and forever.
+
+**V.**  Lord Jesus Christ, who said to your Apostles, Peace I leave you, my peace I give you, look not on our sins, but on the faith of your Church, and graciously grant her peace and unity in accordance with your will. Who live and reign forever and ever.
+
+**R.**  Amen.
+
+**V.**  The peace of the Lord be with you always.
+
+**R.**  And with your spirit.
+
+**V.**  Let us offer each other the sign of peace.
+
+## Agnus Dei
+
+*May this mingling of the Body and Blood of our Lord Jesus Christ bring eternal life to us who receive it.*
+
+**Lamb of God, you take away the sins of the world, have mercy on us.**
+**Lamb of God, you take away the sins of the world, have mercy on us.**
+**Lamb of God, you take away the sins of the world, grant us peace.**
+
+*Lord Jesus Christ, Son of the living God, who by the will of the Father and the work of the Holy Spirit, through your death gave life to the world; free me by this your most holy Body and Blood from all my sins and from every evil; keep me always faithful to your commandments, and never let me be parted from you.*
+
+**V.**  Behold the Lamb of God, behold him who takes away the sins of the world. Blessed are those called to the supper of the Lamb.
+
+**R.**  Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.
+
+*May the Body of Christ keep me safe for eternal life.*
+
+*May the Blood of Christ keep me safe for eternal life.*
+
+## Communion
+
+**V.**  The Body of Christ.
+
+**R.**  Amen.
+
+## Postcommunion
+
+*What has passed our lips as food, O Lord, may we possess in purity of heart,that what has been given to us in time may be our healing for eternity.*
+
+**V.**  Let us pray.
+
+**R.**  Amen.
+
+<br>
+
+# Concluding Rite
+
+**V.**  The Lord be with you.
+
+**R.**  And with your spirit.
+
+**V.**  May almighty God bless you: the Father, and the Son, ✠ and the Holy Spirit.
+
+**R.**  Amen.
+
+**V.**  Go forth, the Mass is ended.
+
+**R.**  Thanks be to God.

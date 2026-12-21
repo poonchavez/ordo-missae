@@ -4,7 +4,7 @@ title: About — Ordo Missæ
 description: About the Ordo Missæ digital catalog.
 ---
 
-# Ordo Missæ
+# About Ordo Missæ
 
 Ordo Missæ is a digital catalogue and reference database dedicated to the Order of Holy Mass in the Roman Catholic Church. Bringing together liturgical texts in both English and Latin, the project seeks to make the rich liturgical heritage of the Latin Western tradition more accessible through a single, organised online platform.
 

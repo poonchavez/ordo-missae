@@ -6,7 +6,7 @@ riteLabel: "Novus Ordo"
 edition: "Latin edition"
 ---
 
-## Ritus Initiales
+# Ritus Initiales
 
 **V.** In nómine Patris, et Fílii, et Spíritus Sancti.
 

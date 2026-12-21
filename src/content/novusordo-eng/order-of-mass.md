@@ -6,7 +6,7 @@ riteLabel: "Novus Ordo"
 edition: "English edition"
 ---
 
-## Introductory Rites
+# Introductory Rites
 
 **V.** In the name of the Father, and of the Son, and of the Holy Spirit.
 

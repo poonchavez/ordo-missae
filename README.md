@@ -30,7 +30,6 @@ npm install
 npm run dev
 ```
 
-
 Astro starts a local development server, usually at `http://localhost:4321`.
 Changes to pages and styles appear as you work.
 
@@ -53,7 +52,6 @@ riteLabel: "Novus Ordo"
 edition: "English edition"
 ---
 ```
-
 
 Write the book text below the closing `---`. Markdown headings and paragraphs
 structure the content; leave a blank line between paragraphs for clear spacing.
@@ -81,7 +79,6 @@ npm run preview      # Preview the production build
 npm run sync:readme  # Generate README.md from this page
 ```
 
-
 The production files are written to `dist/`.
 
 ## README synchronization
@@ -99,7 +96,6 @@ Build and run the site with Docker:
 docker build -t ordo-missae .
 docker run --rm -p 8080:80 ordo-missae
 ```
-
 
 Open `http://localhost:8080` to view the containerized site.
 

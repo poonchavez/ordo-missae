@@ -84,10 +84,16 @@ input {
   font-size: 20px;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: auto;
+}
+
 .header-nav {
   display: flex;
   flex-wrap: wrap;
-  order: 1;
   justify-content: flex-end;
   gap: 12px 30px;
   color: #656357;
@@ -99,7 +105,6 @@ input {
   width: 40px;
   height: 40px;
   flex: 0 0 auto;
-  order: 2;
   place-items: center;
   padding: 0;
   border: 1px solid transparent;
@@ -141,6 +146,36 @@ input {
   backdrop-filter: blur(2px);
 }
 
+@keyframes search-dialog-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes search-backdrop-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.search-dialog[open] {
+  animation: search-dialog-appear 200ms ease-out both;
+}
+
+.search-dialog[open]::backdrop {
+  animation: search-backdrop-appear 200ms ease-out both;
+}
+
 .search-form {
   padding: 24px;
 }
@@ -167,7 +202,6 @@ input {
   background: transparent;
   color: var(--ink);
   cursor: pointer;
-  font-family: Arial, sans-serif;
   font-size: 24px;
   line-height: 1;
 }
@@ -187,7 +221,7 @@ input {
   border-radius: 0;
   background: #fffdf8;
   color: var(--ink);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 14px;
 }
 
@@ -198,7 +232,7 @@ input {
   background: var(--red);
   color: #fffdf8;
   cursor: pointer;
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 12px;
 }
 
@@ -215,7 +249,7 @@ input {
   min-height: 1.4em;
   margin: 14px 0 8px;
   color: var(--muted);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 12px;
   line-height: 1.5;
 }
@@ -245,7 +279,7 @@ input {
 
 .search-results a span {
   color: var(--muted);
-  font-family: Arial, sans-serif;
+  font-family: var(--serif);
   font-size: 11px;
   line-height: 1.5;
 }
@@ -812,6 +846,10 @@ input {
     background: transparent;
     color: var(--ink);
     cursor: pointer;
+  }
+
+  .header-actions {
+    display: contents;
   }
 
   .search-toggle {

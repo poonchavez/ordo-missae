@@ -19,14 +19,13 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     </div>
 
     <div class="book-grid">
-      {books.map((book, index) => (
+      {books.map((book) => (
         <BookCard
           title={book.data.title}
           language={book.data.language}
           riteLabel={book.data.riteLabel}
           edition={book.data.edition}
           href={`${baseUrl}${book.collection}/${book.id}/`}
-          index={String(index + 1).padStart(2, "0")}
         />
       ))}
     </div>

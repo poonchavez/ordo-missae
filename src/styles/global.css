@@ -433,12 +433,6 @@ input {
   text-align: center;
 }
 
-.book-card:nth-child(even) .book-cover {
-  background:
-    linear-gradient(90deg, rgb(0 0 0 / 18%), transparent 9%, transparent 92%, rgb(0 0 0 / 10%)),
-    #454332;
-}
-
 .cover-rule {
   position: absolute;
   top: 12px;
@@ -454,13 +448,6 @@ input {
   inset: 4px;
   border: 1px solid rgb(218 191 134 / 38%);
   content: "";
-}
-
-.cover-index {
-  position: absolute;
-  top: 25px;
-  font-size: 9px;
-  letter-spacing: 0.12em;
 }
 
 .cover-cross {

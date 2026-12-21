@@ -26,7 +26,9 @@ description: How to read, edit, and build the Ordo Missæ catalog.
 
 ## About this project
 
-**Ordo Missæ** is a digital catalog and database of the Order of Holy Mass in the Latin-Western Rite traditions of the Roman Catholic Church. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
+**Ordo Missæ** digital archive and reference library dedicated to the preservation, documentation, and study of the liturgical texts and editions of the Order of Holy Mass in the Roman Catholic Church's Latin liturgical tradition. 
+
+Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
 
 ## Technology stack
 

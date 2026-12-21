@@ -6,6 +6,7 @@ riteLabel: "Novus Ordo"
 edition: "English edition"
 ---
 
-The English Order of Mass will be presented here.
+# Introductory Rites
 
-This book is being prepared for the digital collection.
+V.  In the name of the Father, and of the Son, and of the Holy Spirit.
+R.  Amen.

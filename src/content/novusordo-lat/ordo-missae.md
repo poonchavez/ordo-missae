@@ -6,6 +6,7 @@ riteLabel: "Novus Ordo"
 edition: "Latin edition"
 ---
 
-The Latin Ordo Missæ will be presented here.
+# Ritus Initiales
 
-This book is being prepared for the digital collection.
+V.  In nómine Patris, et Fílii, et Spíritus Sancti.
+R.  Amen.

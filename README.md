@@ -1,43 +1,103 @@
 # Ordo Missæ
 
-A digital catalog of the Order of Holy Mass in the Latin-Western Rite liturgies, with separate English and Latin collections. Book texts are plain Markdown files under `src/content/`, so they can be edited without MDX syntax. MDX remains available for richer content when needed.
+A digital catalog of the Order of Holy Mass in the Latin-Western Rite, with English and Latin Novus Ordo collections. Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
 
-## Technologies
+## Technology stack
 
-- **Astro** — framework for building the site and generating static pages.
-- **JavaScript** and **TypeScript** — used for client-side behavior, Astro
-  configuration, and content configuration.
-- **Markdown** and **MDX** — formats for the liturgical texts and richer
-  content; MDX support is provided by `@astrojs/mdx`.
-- **CSS** and **Tailwind CSS 4** — used to style the site, with Tailwind
-  integrated through Vite.
-- **Vite** — development server and build tooling used by Astro.
-- **Node.js** and **npm** — runtime and package manager for development and
-  builds.
-- **Docker** and **nginx** — used to build and serve the production static
-  site as a container.
+- **Astro** generates the static pages and manages the content collections.
+- **JavaScript** and **TypeScript** support site behavior and configuration.
+- **Markdown** and **MDX** are used for book content; MDX is provided by
+  `@astrojs/mdx`.
+- **CSS**, **Tailwind CSS 4**, and **Vite** provide styling and build tooling.
+- **Node.js** and **npm** are used for development and production builds.
+- **Docker** and **nginx** can serve the built site as a container.
 
-## Development
+## Requirements
+
+Use Node.js **22.23.4 or newer** and npm.
+
+## Getting started
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Build
+Astro starts a local development server, usually at `http://localhost:4321`.
+Changes to pages and styles appear as you work.
 
-```sh
-npm run build
-npm run preview
+## Adding or editing book content
+
+Book files are organized by collection:
+
+- `src/content/novusordo-eng/` contains English books.
+- `src/content/novusordo-lat/` contains Latin books.
+
+Add a `.md` or `.mdx` file to the appropriate directory. Each book needs
+frontmatter with the following fields:
+
+```yaml
+---
+title: "Order of Mass"
+description: "The Ordinary of the Mass in English."
+language: "English"
+riteLabel: "Novus Ordo"
+edition: "English edition"
+---
 ```
 
+Write the book text below the closing `---`. Markdown headings and paragraphs
+structure the content; leave a blank line between paragraphs for clear spacing.
+The filename becomes part of the book's URL.
+
+## Project structure
+
+```text
+src/
+  components/       Shared interface components
+  content/          English and Latin book texts
+  layouts/          Shared page layouts
+  pages/            Homepage, information pages, and book routes
+  styles/           Global styles
+scripts/
+  sync-readme.mjs   Generates README.md from this page
+```
+
+## Commands
+
+```sh
+npm run dev          # Start the local development server
+npm run build        # Sync README, check Astro files, and build the site
+npm run preview      # Preview the production build
+npm run sync:readme  # Generate README.md from this page
+```
+
+The production files are written to `dist/`.
+
+## README synchronization
+
+This Documentation page is the source of truth for `README.md`. Edit
+`src/pages/documentation.md`; `npm run build` and the deployment workflow
+generate the README from its Markdown body. Changes made directly to
+`README.md` are replaced by the canonical page content on the next sync.
+
 ## Docker
+
+Build and run the site with Docker:
 
 ```sh
 docker build -t ordo-missae .
 docker run --rm -p 8080:80 ordo-missae
 ```
 
-## Live preview
+Open `http://localhost:8080` to view the containerized site.
 
-The site will be available at `http://localhost:8080`.
+## Deployment
+
+Pushing to the `main` branch runs the GitHub Actions workflow to build and
+deploy the site to GitHub Pages. The workflow can also be started manually from
+the repository's Actions tab.
+
+## License
+
+This project is released under the MIT License. See [`LICENSE`](./LICENSE).

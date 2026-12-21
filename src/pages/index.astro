@@ -5,7 +5,14 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 
 const englishBooks = await getCollection("novusordo-eng");
 const latinBooks = await getCollection("novusordo-lat");
-const books = [...englishBooks, ...latinBooks];
+const tridentineBooks = await getCollection("tridentine");
+const anglicanOrdinariateBooks = await getCollection("anglican-ordinariate-use");
+const books = [
+  ...englishBooks,
+  ...latinBooks,
+  ...tridentineBooks,
+  ...anglicanOrdinariateBooks,
+];
 const baseUrl = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;

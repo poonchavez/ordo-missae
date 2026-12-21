@@ -25,6 +25,8 @@ export const GET: APIRoute = async () => {
   const books = [
     ...(await getCollection("novusordo-eng")),
     ...(await getCollection("novusordo-lat")),
+    ...(await getCollection("tridentine")),
+    ...(await getCollection("anglican-ordinariate-use")),
   ];
 
   const documents = [

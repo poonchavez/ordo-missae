@@ -26,7 +26,25 @@ const novusOrdoLatin = defineCollection({
   schema: bookSchema,
 });
 
+const tridentine = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/tridentine",
+  }),
+  schema: bookSchema,
+});
+
+const anglicanOrdinariateUse = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/anglican-ordinariate-use",
+  }),
+  schema: bookSchema,
+});
+
 export const collections = {
   "novusordo-eng": novusOrdoEnglish,
   "novusordo-lat": novusOrdoLatin,
+  tridentine,
+  "anglican-ordinariate-use": anglicanOrdinariateUse,
 };

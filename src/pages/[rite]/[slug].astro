@@ -6,6 +6,8 @@ export async function getStaticPaths() {
   const books = [
     ...(await getCollection("novusordo-eng")),
     ...(await getCollection("novusordo-lat")),
+    ...(await getCollection("tridentine")),
+    ...(await getCollection("anglican-ordinariate-use")),
   ];
 
   return books.map((book) => ({

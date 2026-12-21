@@ -86,6 +86,8 @@ Book files are organized by collection:
 
 - `src/content/novusordo-eng/` contains the English-Novus Ordo Ordinary of Mass.
 - `src/content/novusordo-lat/` contains the Latin-Novus Ordo Ordinary of Mass.
+- `src/content/tridentine/` contains the Tridentine Rite placeholder; its text is to be added.
+- `src/content/anglican-ordinariate-use/` contains the Anglican Ordinariate Use placeholder; its text is to be added.
 
 Add a `.md` or `.mdx` file to the appropriate directory. Each book needs
 frontmatter with the following fields, for example:

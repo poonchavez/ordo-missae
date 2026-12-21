@@ -1,9 +1,6 @@
 # Ordo Missae
 
-A digital catalog of the Order of Holy Mass, with separate English and Latin
-Novus Ordo collections. Book texts are plain Markdown files under
-`src/content/`, so they can be edited without MDX syntax. MDX remains available
-for richer content when needed.
+A digital catalog of the Order of Holy Mass in the Latin-Western Rite liturgies, with separate English and Latin collections. Book texts are plain Markdown files under `src/content/`, so they can be edited without MDX syntax. MDX remains available for richer content when needed.
 
 ## Technologies
 

@@ -1,12 +1,14 @@
 ---
 title: "Ordo Missæ"
-description: "The Ordinary of the Mass in Latin, arranged for prayer and reference."
+description: "The Ordinary of the Mass in Latin Novus Ordo, arranged for prayer and reference."
 language: "Latin"
 riteLabel: "Novus Ordo"
 edition: "Latin edition"
 ---
 
 # Ritus Initiales
+
+## Incipit
 
 **V.**  In nómine Patris, ✠ et Fílii, et Spíritus Sancti.
 
@@ -15,6 +17,8 @@ edition: "Latin edition"
 **V.**  Dóminus vobíscum.
 
 **R.**  Et cum spíritu tuo.
+
+## Confíteor
 
 **V.**  Fratres, agnoscámus peccáta nostra, ut apti simus ad sacra mystéria celebránda.
 
@@ -51,6 +55,8 @@ edition: "Latin edition"
 <br>
 
 # Liturgia verbi
+
+## Lectio
 
 **V.**  Verbum Dómini.
 

@@ -164,5 +164,27 @@ whence it shall become for us our spiritual drink.
 Therefore most merciful Father, we humbly pray thee, through Jesus Christ thy Son our Lord, and we ask, that thou accept and bless these gifts, these offerings, these holy and unblemished sacrifices. We offer them unto thee, first, for thy holy Catholic Church: that
 thou vouchsafe to keep her in peace, to guard, unite, and govern
 her throughout the whole world; together with thy servant Leo our
-Pope, and N. our Bishop, , and all the faithful
+Pope, and N. our Bishop, and all the faithful
 guardians of the catholic and apostolic faith.
+
+Remember O Lord, thy servants and handmaids, and all who here around us stand, whose faith is known unto thee
+and their steadfastness manifest, on whose behalf we offer unto
+thee, or who themselves offer unto thee this sacrifice of praise; for
+themselves, and for all who are theirs; for the redemption of their
+souls, for the hope of their health and well-being; and who offer
+their prayers unto thee, the eternal God, the living and the true.
+
+United in one communion, we venerate the memory, first of the
+glorious ever-virgin Mary, Mother of our God and Lord Jesus Christ; of Blessed Joseph her spouse; as also of thy blessed Apostles and
+Martyrs, Peter and Paul, Andrew, James, John, Thomas, James,
+Philip, Bartholomew, Matthew, Simon and Thaddeus; Linus, Cletus,
+Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John
+and Paul, Cosmas and Damian, and of all thy saints; grant that by
+their merits and prayers we may in all things be defended with the
+help of thy protection. Through the same Christ, our Lord. Amen.
+
+We beseech thee then, O Lord, graciously to accept this oblation
+from us thy servants, and from thy whole family; order thou our
+days in thy peace, and bid us to be delivered from eternal
+damnation, and to be numbered in the fold of thine elect. Through the same Christ, our Lord. Amen.
+

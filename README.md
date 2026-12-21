@@ -47,13 +47,32 @@ npm --version
 
 ## Getting started
 
+Clone the repository and move into the project directory:
+
 ```sh
-npm install
+git clone https://github.com/poonchavez/ordo-missae.git
+cd ordo-missae
+```
+
+Install the project dependencies, then start the local development server:
+
+```sh
+npm ci
 npm run dev
 ```
 
-Astro starts a local development server, usually at `http://localhost:4321`.
-Changes to pages and styles appear as you work.
+Open `http://localhost:4321` in your browser. Astro refreshes the page as you
+edit files. Stop the development server by pressing `Ctrl+C` in the terminal.
+
+To check the production build locally, run:
+
+```sh
+npm run build
+npm run preview
+```
+
+The build output is written to `dist/`. The preview server prints its local URL
+in the terminal; use it to inspect the built site before publishing.
 
 ## Adding or editing book content
 

@@ -18,9 +18,9 @@ Chavez Poon is a Hong Kong-born, UK-based young Traditionalist Roman Catholic la
 
 His creative work spans independent filmmaking, video production, freelance writing, and social media content creation. He also works as a Production Assistant at EWTN Great Britain, contributing to a range of media projects through research, interviewing, filming, presenting, and video editing.
 
-Coding and website development are also longstanding personal interests. He began developing websites around the age of 16 and continues to enjoy creating useful, accessible digital projects. He views programming not only as a technical craft but also as an opportunity to build community and collaborate in a spirit of service and unity in Christ.
+Coding and website development are also longstanding personal interests and hobbies. He began developing websites around the age of 16 and continues to enjoy creating useful, accessible digital projects. He views programming not only as a technical craft but also as an opportunity to build community and collaborate in a spirit of service and unity in Christ.
 
-Together, these roles and interests give him experience across the liturgical life of the Church, the media production process, and digital development, from research, filming, and editing to building accessible online platforms.
+Together with these particular roles and interests give him experience across the liturgical life of the Church, the media production process, and digital development, from research, filming, and editing to building accessible online platforms.
 
 * <a href="https://www.chavezpoon.com" target="_blank" rel="noopener noreferrer">Personal Website</a>
 

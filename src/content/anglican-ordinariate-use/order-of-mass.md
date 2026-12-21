@@ -261,3 +261,38 @@ ages, world without end.
 # Communion Rite
 
 ## Pater noster
+
+**V.**  As our Saviour Christ hath commanded and taught us, we are bold
+to say:
+
+**Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil.**
+
+**V.**  Deliver us, O Lord, we beseech thee, from all evils, past, present,
+and to come; and at the intercession of the blessed and glorious
+ever Virgin Mary, Mother of God, with thy blessed Apostles Peter
+and Paul, and with Andrew, and all the Saints, favourably grant
+peace in our days, that by the help of thine availing mercy we may
+ever both be free from sin and safe from all distress.
+
+**R.**  For thine is the kingdom, and the power, and the glory, for
+ever and ever. Amen.
+
+**V.**  O Lord Jesus Christ, who saidst to thine Apostles, Peace I leave with
+you; my peace I give unto you: Regard not our sins, but the faith of
+thy Church; and grant to her peace and unity according to thy will;
+who livest and reignest with the Father and the Holy Spirit, one
+God, world without end.
+
+**R.**  Amen.
+
+**V.**  The peace of the Lord be always with you.
+
+**R.**  And with thy spirit.
+
+## Agnus Dei
+
+**V.**  Christ our Passover is sacrificed for us.
+
+**R.**  Therefore let us keep the feast.
+
+**O Lamb of God, that takest away the sins of the world, have mercy upon us. O Lamb of God, that takest away the sins of the world, have mercy upon us. O Lamb of God, that takest away the sins of the world, grant us thy peace.**

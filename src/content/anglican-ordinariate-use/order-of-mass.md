@@ -161,7 +161,7 @@ whence it shall become for us our spiritual drink.
 
 # Eucharistic Prayer
 
-Therefore most merciful Father, we humbly pray thee, through Jesus Christ thy Son our Lord, and we ask, that thou accept and bless these gifts, these offerings, these holy and unblemished sacrifices. We offer them unto thee, first, for thy holy Catholic Church: that
+Therefore most merciful Father, we humbly pray thee, through Jesus Christ thy Son our Lord, and we ask, that thou accept and bless ✠ these gifts, these offerings, these holy and unblemished sacrifices. We offer them unto thee, first, for thy holy Catholic Church: that
 thou vouchsafe to keep her in peace, to guard, unite, and govern
 her throughout the whole world; together with thy servant Leo our
 Pope, and N. our Bishop, and all the faithful
@@ -338,7 +338,7 @@ preserve my body and soul unto everlasting life. Amen.*
 
 **V.**  The peace of God, which passeth all understanding, keep your
 hearts and minds in the knowledge and love of God, and of his Son
-Jesus Christ our Lord; and the blessing  of God Almighty, the Father, the Son, and the
+Jesus Christ our Lord; and the blessing ✠ of God Almighty, the Father, the Son, and the
 Holy Spirit, be amongst you, and remain with you always.
 
 **R.**  Amen.

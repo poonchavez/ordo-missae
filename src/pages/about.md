@@ -1,0 +1,23 @@
+---
+layout: ../layouts/MarkdownPageLayout.astro
+title: About — Ordo Missae
+description: About the Ordo Missae digital catalog.
+---
+
+# Ordo Missae
+
+Ordo Missae is a digital catalog of the Order of Holy Mass, bringing together English and Latin texts from the Latin-Western Rite in one place. It offers readers a straightforward way to browse the available editions and read each book online.
+
+The collection is intended for reading and reference, and will grow as additional texts and editions are prepared. Book content is maintained in Markdown files, keeping the texts easy to update and separate from the site's presentation.
+
+# About the developer
+
+Originally from Hong Kong and now based in Norfolk, United Kingdom, Chavez Poon is a Traditionalist Roman Catholic lay acolyte and Master of Ceremonies. He brings more than a decade of experience in liturgical and ceremonial service.
+
+His creative work spans independent filmmaking, video production, freelance writing, and social media content creation. He also works as a Production Assistant at EWTN Great Britain, contributing to a range of media projects through research, interviewing, filming, presenting, and video editing.
+
+Together, these roles give him experience across both the liturgical life of the Church and the media production process, from research and interviews to filming, presenting, and editing.
+
+* [Personal Website](https://www.chavezpoon.com)
+
+* [GitHub Profile](https://github.com/poonchavez)

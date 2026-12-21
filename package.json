@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "build": "npm run sync:readme && astro check && astro build",
+    "sync:readme": "node scripts/sync-readme.mjs",
     "preview": "astro preview"
   },
   "dependencies": {

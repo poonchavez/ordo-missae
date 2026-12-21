@@ -52,3 +52,31 @@ Law and the Prophets.
 **V.**  Let us pray.
 
 **R.**  Amen.
+
+<br>
+
+# Liturgy of the Word
+
+## Reading
+
+**V.**  The Word of the Lord.
+
+**R.**  Thanks be to God.
+
+## Gospel
+
+*The Lord be in my heart and on my lips, that I may worthily and fitly proclaim his holy Gospel. Amen.*
+
+**V.**  The Lord be with you.
+
+**R.**  And with thy spirit.
+
+**V.**  A reading from the holy Gospel according to N.
+
+**R.**  Glory be to thee, O Lord.
+
+**V.**  The Gospel of the Lord.
+
+**R.**  Praise be to thee, O Christ.
+
+*Through the words of the Gospel may our sins be blotted out.*

@@ -72,7 +72,7 @@ edition: ""
 
 **R.**  Glory to you, O Lord.
 
-**V.**  The Word of the Lord.
+**V.**  The Gospel of the Lord.
 
 **R.**  Praise to you, Lord Jesus Christ.
 

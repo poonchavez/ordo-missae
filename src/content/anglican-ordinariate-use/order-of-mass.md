@@ -136,3 +136,31 @@ whence it shall become for us our spiritual drink.
 **V.**  Pray, brethern, that my sacrifice and yours may be acceptable to God, the  Father almighty.
 
 **R.**  May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church.
+
+## Preface
+
+**V.**  The Lord be with you.
+
+**R.**  And with thy spirit.
+
+**V.**  Lift up your hearts.
+
+**R.**  We lift them up to the Lord.
+
+**V.**  Let us give thanks to the Lord our God.
+
+**R.**  It is meet and right so to do.
+
+## Sanctus
+
+**Holy, holy, holy, Lord God of Hosts: Heaven and earth are full of thy glory. Glory be to thee, O Lord Most High. Blessed is he that cometh in the Name of the Lord. Hosanna in the Highest.**
+
+<br>
+
+# Eucharistic Prayer
+
+Therefore most merciful Father, we humbly pray thee, through Jesus Christ thy Son our Lord, and we ask, that thou accept and bless these gifts, these offerings, these holy and unblemished sacrifices. We offer them unto thee, first, for thy holy Catholic Church: that
+thou vouchsafe to keep her in peace, to guard, unite, and govern
+her throughout the whole world; together with thy servant Leo our
+Pope, and N. our Bishop, , and all the faithful
+guardians of the catholic and apostolic faith.

@@ -10,7 +10,7 @@ Ordo Missae is a digital catalog of the Order of Holy Mass, bringing together En
 
 The collection is intended for reading and reference, and will grow as additional texts and editions are prepared. Book content is maintained in Markdown files, keeping the texts easy to update and separate from the site's presentation.
 
-<hr>
+<br>
 
 # About the developer
 

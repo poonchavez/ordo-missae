@@ -98,11 +98,24 @@ docker run --rm -p 8080:80 ordo-missae
 
 Open `http://localhost:8080` to view the containerized site.
 
-## Deployment
+## Cloudflare Pages deployment
 
-Pushing to the `main` branch runs the GitHub Actions workflow to build and
-deploy the site to GitHub Pages. The workflow can also be started manually from
-the repository's Actions tab.
+The live site is published at [ordo-missae.pages.dev](https://ordo-missae.pages.dev/).
+Cloudflare Pages serves the static site generated in `dist/`. For a
+Git-connected Cloudflare Pages project, use these build settings:
+
+- **Build command:** `npm run build`
+- **Build output directory:** `dist`
+- **Node.js version:** 22.23.4 or newer
+
+Automatic deployments follow the production branch and build settings
+configured in the Cloudflare Pages project.
+
+## GitHub Pages workflow
+
+This repository also includes a GitHub Actions workflow that builds and
+deploys to GitHub Pages when changes are pushed to `main`. It can also be
+started manually from the repository's Actions tab.
 
 ## License
 

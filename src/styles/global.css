@@ -500,14 +500,19 @@ input {
   grid-row: 2;
   align-self: start;
   display: grid;
-  gap: 14px;
+  gap: 0;
+  /* Let the contents overflow without stretching the row beside the sidebar. */
+  height: 0;
   margin: 0 0 2rem;
+  overflow: visible;
   padding: 16px 0 16px 20px;
   border-left: 1px solid var(--line);
 }
 
-.docs-toc-heading {
-  margin: 0;
+.info-page .docs-toc-heading {
+  margin: 0 0 0 -21px;
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
   color: var(--muted);
   font-size: 12px;
   letter-spacing: 0.12em;
@@ -518,8 +523,9 @@ input {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 4px;
-  margin: 0;
-  padding: 0;
+  margin: 0 0 0 -21px;
+  padding: 14px 0 0 20px;
+  border-left: 1px solid var(--line);
   list-style: none;
 }
 

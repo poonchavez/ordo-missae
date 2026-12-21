@@ -172,6 +172,70 @@ Per quem hæc ómnia, Dómine, semper bona creas, sanctíficas, vivíficas, bene
 
 # Ritus communionis
 
+## Pater noster
+
 **V.**  Praecéptis salutáribus móniti, et divína institutióne formáti, audémus dícere:
 
 **Pater noster, qui es in cælis. Sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem: Sed líbera nos a malo.**
+
+**V.**  Líbera nos, quæsumus, Dómine, ab ómnibus malis, da propítius pacem in diébus nostris, ut, ope misericórdiæ tuæ adiúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri: exspectántes beátam spem et advéntum Salvatóris nostri Iesu Christi.
+
+**R.**  Quia tuum est regnum, et potéstas, et glória in sæcula.
+
+**V.**  Dómine Iesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis: ne respícias peccáta nostra, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris. Qui vivis et regnas in sæcula sæculórum.
+
+**R.**  Amen.
+
+**V.**  Pax Dómini sit semper vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Offérte vobis pacem.
+
+## Agnus Dei
+
+*Hæc commíxtio, Córporis et Sánguinis Dómini nostri Iesu Christi, fiat accipiéntibus nobis in vitam ætérnam. Amen.*
+
+**Agnus Dei, qui tollis peccáta mundi: miserére nobis.**
+**Agnus Dei, qui tollis peccáta mundi: miserére nobis.**
+**Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.**
+
+*Dómine Iesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas.*
+
+**V.**  Ecce Agnus Dei, ecce qui tollit peccáta mundi. Beáti qui ad cenam Agni vocáti sunt.
+
+**R.**  Dómine, non sum dignus, ut intres sub téctum meum, sed tantum dic verbo, et sanábitur ánima mea.
+
+*Corpus Christi custódiat me in vitam ætérnam.*
+
+*Sanguis Christi custódiat me in vitam ætérnam.*
+
+## Communio
+
+**V.**  Corpus Christi.
+
+**R.**  Amen.
+
+## Postcommunio
+
+*Quod ore súmpsimus, Dómine, pura mente capiámus, et de múnere temporáli fiat nobis remédium sempitérnum.*
+
+**V.**  Oremus.
+
+**R.**  Amen.
+
+<br>
+
+# Ritus conclusionis
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Benedícat vos omnípotens Deus, Pater, et Fílius, ✠ et Spíritus Sanctus.
+
+**R.**  Amen.
+
+**V.**  Ite, missa est.
+
+**R.**  Deo grátias.

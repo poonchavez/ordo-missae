@@ -1,9 +1,9 @@
 ---
 title: "Anglican Ordinariate Use"
-description: "The Order of Mass according to the Anglican Ordinariate Use of the Moto Propio Anglicanorum Coetibus. Full text to be added."
+description: "The Order of Mass according to the Anglican Ordinariate Use of the Moto Propio Anglicanorum Coetibus issued by Pope Benedict XVI."
 language: "English"
 riteLabel: "Anglican Ordinariate Use"
-edition: "Text coming soon"
+edition: ""
 ---
 
 ## Mass text to be added

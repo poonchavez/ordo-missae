@@ -3,7 +3,7 @@ title: "Ordo Missæ"
 description: "The Ordinary of the Mass in Latin Novus Ordo, arranged for prayer and reference."
 language: "Latin"
 riteLabel: "Novus Ordo"
-edition: "Latin edition"
+edition: ""
 ---
 
 # Ritus Initiales

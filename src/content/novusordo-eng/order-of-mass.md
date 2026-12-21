@@ -3,7 +3,7 @@ title: "Order of Mass"
 description: "The Ordinary of the Mass in English Novus Ordo, arranged for prayer and reference."
 language: "English"
 riteLabel: "Novus Ordo"
-edition: "English edition"
+edition: ""
 ---
 
 # Introductory Rites

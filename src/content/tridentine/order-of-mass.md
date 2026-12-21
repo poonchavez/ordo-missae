@@ -1,9 +1,9 @@
 ---
 title: "Tridentine Rite"
-description: "The Order of Mass according to the Tridentine Rite. Full text to be added."
+description: "The Order of Mass according to the Tridentine Rite."
 language: "Latin"
 riteLabel: "Tridentine Rite"
-edition: "Text coming soon"
+edition: ""
 ---
 
 ## Mass text to be added

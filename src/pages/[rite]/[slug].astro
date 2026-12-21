@@ -23,7 +23,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 
 <SiteLayout title={`${book.data.title} — Ordo Missæ`} description={book.data.description}>
   <main class="book-page">
-    <a class="back-link" href={baseUrl}>← All books</a>
+    <a class="back-link" href={baseUrl}>&#x2190;&#xFE0E; All books</a>
     <div class="book-page-heading">
       <p class="eyebrow">{book.data.riteLabel} · {book.data.language}</p>
       <h1>{book.data.title}</h1>

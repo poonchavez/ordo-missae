@@ -9,10 +9,72 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     <span class="wordmark-mark" aria-hidden="true">✣</span>
     <span>Ordo Missæ</span>
   </a>
-  <nav class="header-nav" aria-label="Main navigation">
+  <button
+    class="menu-toggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="site-navigation"
+    data-menu-toggle
+  >
+    <span class="menu-icon" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+  <nav class="header-nav" id="site-navigation" aria-label="Main navigation">
     <a href={baseUrl}>Home</a>
     <a href={`${baseUrl}about/`}>About</a>
     <a href={`${baseUrl}documentation/`}>Documentation</a>
     <a href={`${baseUrl}contact/`}>Contact</a>
   </nav>
 </header>
+
+<script>
+  const menuToggle = document.querySelector<HTMLButtonElement>("[data-menu-toggle]");
+  const navigation = document.querySelector<HTMLElement>("#site-navigation");
+  const siteHeader = menuToggle?.closest(".site-header");
+
+  if (!menuToggle || !navigation || !(siteHeader instanceof HTMLElement)) {
+    throw new Error("The mobile navigation controls could not be initialized.");
+  }
+
+  const setMenuOpen = (isOpen: boolean) => {
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu",
+    );
+    siteHeader.toggleAttribute("data-menu-open", isOpen);
+  };
+
+  menuToggle.addEventListener("click", () => {
+    setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  navigation.addEventListener("click", (event) => {
+    if (event.target instanceof Element && event.target.closest("a")) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (event.target instanceof Node && !siteHeader.contains(event.target)) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      menuToggle.focus();
+    }
+  });
+
+  window.matchMedia("(min-width: 521px)").addEventListener("change", (event) => {
+    if (event.matches) {
+      setMenuOpen(false);
+    }
+  });
+</script>

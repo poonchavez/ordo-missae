@@ -93,6 +93,10 @@ input {
   font-size: 12px;
 }
 
+.menu-toggle {
+  display: none;
+}
+
 .header-nav a,
 .footer-links a {
   transition: color 160ms ease;
@@ -168,6 +172,7 @@ input {
 
 .book-card-link:focus-visible,
 .header-nav a:focus-visible,
+.menu-toggle:focus-visible,
 .footer-links a:focus-visible {
   outline: 2px solid var(--red);
   outline-offset: 4px;
@@ -547,17 +552,59 @@ input {
   }
 
   .site-header {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
     gap: 12px;
-    padding: 15px 0;
+    padding: 10px 0;
+  }
+
+  .menu-toggle {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    margin-left: auto;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .menu-icon {
+    display: grid;
+    gap: 4px;
+  }
+
+  .menu-icon span {
+    width: 18px;
+    height: 1px;
+    background: currentColor;
   }
 
   .header-nav {
-    justify-content: flex-start;
-    gap: 8px 16px;
-    font-size: 10px;
+    position: absolute;
+    z-index: 5;
+    top: calc(100% + 8px);
+    right: 0;
+    display: none;
+    width: min(240px, calc(100vw - 32px));
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    box-shadow: 0 8px 20px rgb(46 35 25 / 12%);
+  }
+
+  .site-header[data-menu-open] .header-nav {
+    display: flex;
+  }
+
+  .header-nav a {
+    padding: 12px;
   }
 
   .wordmark {

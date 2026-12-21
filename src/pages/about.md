@@ -20,7 +20,7 @@ Ultimately, Ordo Missæ seeks to provide a lasting and accessible digital resour
 
 # About the developer
 
-Chavez Poon is a Hong Kong-born, UK-based young Traditionalist Roman Catholic lay acolyte and Master of Ceremonies. He brings more than a decade of experience in liturgical and ceremonial service, together with a deep appreciation and understanding of the traditions of the sacred liturgy.
+Chavez Poon is a Hong Kong-born, UK-based young Traditionalist Roman Catholic Lay Acolyte and Liturgical Master of Ceremonies. He brings more than a decade of experience in liturgical and ceremonial service, together with a deep appreciation and understanding of the traditions of the sacred liturgy.
 
 His creative work spans independent filmmaking, video production, freelance writing, and social media content creation. He currently works as a Production Assistant at EWTN Great Britain, where he contributes to a variety of media projects through research, interviewing, filming, presenting, and video editing. His work reflects a particular interest in Catholic media, visual storytelling, and communicating the faith through contemporary forms of media.
 

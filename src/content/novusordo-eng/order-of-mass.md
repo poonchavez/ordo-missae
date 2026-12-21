@@ -16,7 +16,7 @@ edition: ""
 
 **R.**  And with your spirit.
 
-## Confíteor 
+## Penitential Act 
 
 **V.**  Brethren, let us acknowledge our sins, that we may prepare ourselves to celebrate the sacred mysteries.
 
@@ -77,6 +77,8 @@ edition: ""
 **R.**  Praise to you, Lord Jesus Christ.
 
 *Through the words of the Gospel may our sins be wiped away.*
+
+## Homily
 
 ## Credo
 

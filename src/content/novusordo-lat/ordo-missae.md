@@ -120,6 +120,8 @@ edition: "Latin edition"
 
 **Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus, qui venit in nómine Dómini. Hosánna in excélsis.**
 
+<br>
+
 # Prex Eucharistica
 
 Te ígitur, clementíssime Pater, per Iesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus, uti accépta hábeas et benedícas, hæc dona, hæc múnera, hæc sancta sacrifícia illibáta, in primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro Leone et Antístite nostro N., et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei cultóribus.
@@ -165,3 +167,11 @@ Per quem hæc ómnia, Dómine, semper bona creas, sanctíficas, vivíficas, bene
 **V.**  Per ipsum, et cum ipso, et in ipso, est tibi Deo Patri omnipoténti, in unitáte Spíritus Sancti, omnis honor et glória per ómnia sæcula sæculórum.
 
 **R.**  Amen.
+
+<br>
+
+# Ritus communionis
+
+**V.**  Praecéptis salutáribus móniti, et divína institutióne formáti, audémus dícere:
+
+**Pater noster, qui es in cælis. Sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem: Sed líbera nos a malo.**

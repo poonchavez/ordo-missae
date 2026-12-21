@@ -619,6 +619,24 @@ input {
   text-align: center;
 }
 
+.book-text h2 {
+  margin: 2.5rem 0 1rem;
+  color: var(--red);
+  font-size: clamp(21px, 3vw, 25px);
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.book-text h2::after {
+  display: block;
+  width: 52px;
+  height: 1px;
+  margin: 0.6rem auto 0;
+  background: var(--gold);
+  content: "";
+}
+
 .book-text p {
   margin: 0 0 1.1rem;
 }

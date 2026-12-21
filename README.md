@@ -1,7 +1,7 @@
 # Ordo Missæ
 
 <nav class="docs-toc" aria-label="Table of contents">
-  <p class="docs-toc-heading">On this page</p>
+  <p class="docs-toc-heading">Table of contents</p>
   <ul>
     <li><a href="#about-this-project">About this project</a></li>
     <li><a href="#technology-stack">Technology stack</a></li>

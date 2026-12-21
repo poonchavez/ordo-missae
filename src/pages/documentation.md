@@ -68,7 +68,7 @@ The filename becomes part of the book's URL.
 ```text
 src/
   components/       Shared interface components
-  content/          English and Latin book texts
+  content/          Texts of the Order of Holy Mass
   layouts/          Shared page layouts
   pages/            Homepage, information pages, and book routes
   styles/           Global styles

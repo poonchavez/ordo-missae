@@ -1,10 +1,10 @@
 ---
 layout: ../layouts/MarkdownPageLayout.astro
-title: Documentation — Ordo Missae
-description: How to read, edit, and build the Ordo Missae catalog.
+title: Documentation — Ordo Missæ
+description: How to read, edit, and build the Ordo Missæ catalog.
 ---
 
-# Ordo Missae
+# Ordo Missæ
 
 A digital catalog of the Order of Holy Mass in the Latin-Western Rite liturgies, with separate English and Latin collections. Book texts are plain Markdown files under `src/content/`, so they can be edited without MDX syntax. MDX remains available for richer content when needed.
 

@@ -18,6 +18,6 @@ His creative work spans independent filmmaking, video production, freelance writ
 
 Together, these roles give him experience across both the liturgical life of the Church and the media production process, from research and interviews to filming, presenting, and editing.
 
-* [Personal Website](https://www.chavezpoon.com)
+* <a href="https://www.chavezpoon.com" target="_blank" rel="noopener noreferrer">Personal Website</a>
 
-* [GitHub Profile](https://github.com/poonchavez)
+* <a href="https://github.com/poonchavez" target="_blank" rel="noopener noreferrer">GitHub Profile</a>

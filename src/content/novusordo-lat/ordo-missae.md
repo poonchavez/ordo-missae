@@ -86,7 +86,7 @@ edition: ""
 
 <br>
 
-# Liturgia eucharistica
+# Liturgia Eucharistica
 
 ## Offertorium
 
@@ -232,7 +232,7 @@ Per quem hæc ómnia, Dómine, semper bona creas, sanctíficas, vivíficas, bene
 
 <br>
 
-# Ritus conclusionis
+# Ritus Conclusionis
 
 **V.**  Dóminus vobíscum.
 

@@ -26,9 +26,11 @@ description: How to read, edit, and build the Ordo Missæ catalog.
 
 ## About this project
 
-**Ordo Missæ** is a digital archive and reference library dedicated to the preservation, documentation, and study of the liturgical texts and editions of the Order of Holy Mass in the Roman Catholic Church's Latin liturgical tradition.
+**Ordo Missæ** is a digital archive and reference library for preserving and presenting editions of the Order of Holy Mass in the Roman Catholic Latin liturgical tradition.
 
-Astro builds the collection as a static website. Book texts are stored as Markdown files, so they can be maintained separately from the site's layout and styling.
+The collection currently includes the Ordinary of the Mass in English and Latin according to the Novus Ordo. Placeholder books for the Tridentine Rite and Anglican Ordinariate Use are also listed, with their texts to be added later. Each book is arranged for clear reading and reference.
+
+Astro builds the collection as a static website. Book texts are stored as Markdown files, separate from the site's layout and styling.
 
 ## Technology stack
 

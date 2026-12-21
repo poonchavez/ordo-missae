@@ -107,7 +107,7 @@ Open `http://localhost:8080` to view the containerized site.
 
 ## Cloudflare Pages deployment
 
-The live site is published at [ordo-missae.pages.dev](https://ordo-missae.pages.dev/).
+The live site is published at <a href="https://ordo-missae.pages.dev/" target="_blank" rel="noopener noreferrer">https://ordo-missae.pages.dev/</a>.
 Cloudflare Pages serves the static site generated in `dist/`. For a
 Git-connected Cloudflare Pages project, use these build settings:
 

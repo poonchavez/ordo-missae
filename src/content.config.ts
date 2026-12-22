@@ -42,9 +42,45 @@ const anglicanOrdinariateUse = defineCollection({
   schema: bookSchema,
 });
 
+const novusOrdoChinese = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/novusordo-chi",
+  }),
+  schema: bookSchema,
+});
+
+const ambrosian = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/ambrosian",
+  }),
+  schema: bookSchema,
+});
+
+const lyonese = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/lyonese",
+  }),
+  schema: bookSchema,
+});
+
+const sarum = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/sarum",
+  }),
+  schema: bookSchema,
+});
+
 export const collections = {
   "novusordo-eng": novusOrdoEnglish,
   "novusordo-lat": novusOrdoLatin,
+  "novusordo-chi": novusOrdoChinese,
   tridentine,
   "anglican-ordinariate-use": anglicanOrdinariateUse,
+  ambrosian,
+  lyonese,
+  sarum,
 };

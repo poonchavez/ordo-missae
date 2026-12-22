@@ -22,7 +22,7 @@
 
 **Ordo Missæ** is a digital archive and reference library for preserving and presenting editions of the Order of Holy Mass in the Roman Catholic Latin liturgical tradition.
 
-The collection currently includes the Ordinary of the Mass in English and Latin according to the Novus Ordo. Placeholder books for the Tridentine Rite and Anglican Ordinariate Use are also listed, with their texts to be added later. Each book is arranged for clear reading and reference.
+The collection includes the Ordinary of the Mass in English and Latin according to the Novus Ordo, plus placeholders for Chinese Novus Ordo, Ambrosian, Lyonese, Sarum, Tridentine, and Anglican Ordinariate Use editions. Additional texts can be added later. Each book is arranged for clear reading and reference.
 
 Astro builds the collection as a static website. Book texts are stored as Markdown files, separate from the site's layout and styling.
 
@@ -82,8 +82,12 @@ Book files are organized by collection:
 
 - `src/content/novusordo-eng/` contains the English-Novus Ordo Ordinary of Mass.
 - `src/content/novusordo-lat/` contains the Latin-Novus Ordo Ordinary of Mass.
+- `src/content/novusordo-chi/` contains the Chinese Novus Ordo placeholder.
 - `src/content/tridentine/` contains the Tridentine Rite placeholder; its text is to be added.
 - `src/content/anglican-ordinariate-use/` contains the Anglican Ordinariate Use placeholder; its text is to be added.
+- `src/content/ambrosian/` contains the Ambrosian Rite placeholder; its text is to be added.
+- `src/content/lyonese/` contains the Lyonese Rite placeholder; its text is to be added.
+- `src/content/sarum/` contains the Sarum Rite placeholder; its text is to be added.
 
 Add a `.md` or `.mdx` file to the appropriate directory. Each book needs
 frontmatter with the following fields, for example:

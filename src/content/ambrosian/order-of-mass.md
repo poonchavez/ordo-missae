@@ -233,6 +233,8 @@ Per quem hæc ómnia, Dómine, semper bona creas, sanctí ✠ ficas, viví ✠ f
 
 **R.**  Amen.
 
+# Ritus Communionis
+
 ## Fractio
 
 *Corpus tuum frangitur, Christe, Calix benedicitur.*
@@ -240,8 +242,6 @@ Per quem hæc ómnia, Dómine, semper bona creas, sanctí ✠ ficas, viví ✠ f
 *Sanguis tuus sit nobis semper ad vitam, et ad salvandas animas, Deus noster.*
 
 *Commixtio ✠ consecrati Corporis et Sanguinis Domini nostri Iesu Christi nobis edentibus et sumentibus proficiat ad vitam et gaudium sempiternum.*
-
-# Ritus Communionis
 
 ## Pater noster
 

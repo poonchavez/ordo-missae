@@ -27,8 +27,6 @@ The site presents complete texts alongside placeholder entries that will later c
 
 Astro builds the collection as a static website. Book texts are stored as Markdown files, separate from the site's layout and styling.
 
-**Live site:** <a href="https://ordo-missae.pages.dev/" target="_blank" rel="noopener noreferrer">ordo-missae.pages.dev</a>
-
 ## Current collection
 
 | Edition | Language | Status |

@@ -46,7 +46,7 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 
 *Rogo te, altissime Deus Sabaoth, Pater Sancte, ut pro peccatis meis possim intercedere, et adstantibus veniam peccatorum promereri, ac pacificas singulorum hostias immolare.*
 
-*Oramus te, Domine, per merita Sanctorum tuorum, quorum reliquiae hic sunt, et omnium Sanctorum: ut indulgere digneris omnia peccata mea. Amen.*
+*Oramus te, Domine, per merita Sanctorum tuorum, quorum reliquiæ hic sunt, et omnium Sanctorum: ut indulgere digneris omnia peccata mea. Amen.*
 
 ## Ingressa
 
@@ -146,13 +146,13 @@ If the Deacon is present:
 
 *Suscipe, clementissime Pater, hunc calicem, vinum aqua mixtum, ut fiat Unigeniti tui sanguis. In nomine Patris ✠ et Filii et Spiritus Sancti. Amen.*
 
-*Omnipotens, sempiterne Deus, placabilis et acceptabilis sit tibi haec oblatio, quam ego indignus pro me misero peccatore et pro delictis meis innumerabilibus tuae pietati offero, ut veniam et remissionem omnium peccatorum meorum mihi concedas, et iniquitates meas ne respexeris, sed sola tua misericordia mihi prosit indigno. Per Christum Dominum nostrum. Amen.*
+*Omnipotens, sempiterne Deus, placabilis et acceptabilis sit tibi hæc oblatio, quam ego indignus pro me misero peccatore et pro delictis meis innumerabilibus tuæ pietati offero, ut veniam et remissionem omnium peccatorum meorum mihi concedas, et iniquitates meas ne respexeris, sed sola tua misericordia mihi prosit indigno. Per Christum Dominum nostrum. Amen.*
 
-*Et suscipe, Sancta Trinitas, hanc oblationem, quam tibi offerimus pro regimine et custodia atque unitate catholicae fidei et pro veneratione quoque beatae Dei genitricis Mariae omniumque simul Sanctorum tuorum, et pro salute et incolumitate famulorum famularumque tuarum et omnium, pro quibus clementiam tuam implorare polliciti sumus et quorum quarumque eleemosynas suscepimus: et omnium fidelium Christianorum, tam vivorum quam defunctorum: ut te miserante, remissionem omnium peccatorum et aeternae beatitudinis praemia in tuis laudibus fideliter perseverando percipere mereantur, ad gloriam et honorem nominis tui, Deus misericordissime rerum Conditor. Per Christum Dominum nostrum. Amen.*
+*Et suscipe, Sancta Trinitas, hanc oblationem, quam tibi offerimus pro regimine et custodia atque unitate catholicæ fidei et pro veneratione quoque beatæ Dei genitricis Mariæ omniumque simul Sanctorum tuorum, et pro salute et incolumitate famulorum famularumque tuarum et omnium, pro quibus clementiam tuam implorare polliciti sumus et quorum quarumque eleemosynas suscepimus: et omnium fidelium Christianorum, tam vivorum quam defunctorum: ut te miserante, remissionem omnium peccatorum et æternæ beatitudinis præmia in tuis laudibus fideliter perseverando percipere mereantur, ad gloriam et honorem nominis tui, Deus misericordissime rerum Conditor. Per Christum Dominum nostrum. Amen.*
 
 *Et suscipe, Sancta Trinitas, hanc oblationem pro emundatione mea, ut mundes et purges me ab universis peccatorum maculis, quatenus tibi digne ministrare merear, Deus et clementissime Domine.*
 
-*Benedictio Dei omnipotentis Patris ✠ et Filii et Spiritus Sancti copiosa de coelis descendat super hanc nostram oblationem: et accepta tibi sit haec oblatio, Domine sancte, Pater omnipotens, aeterne Deus, misericordissime rerum Conditor.*
+*Benedictio Dei omnipotentis Patris ✠ et Filii et Spiritus Sancti copiosa de coelis descendat super hanc nostram oblationem: et accepta tibi sit hæc oblatio, Domine sancte, Pater omnipotens, æterne Deus, misericordissime rerum Conditor.*
 
 ## Credo
 
@@ -201,7 +201,7 @@ quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispón
 
 Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, bene ✠ díctam, adscríp ✠ tam, ra ✠ tam, rationábilem, acceptabilémque fácere dignéris: ut nobis Cor ✠ pus et San ✠ guis fiat dilectíssimi Fílii tui, Dómini nostri Iesu Christi.
 
-Qui, prídie quam paterétur, ccépit panem in sanctas ac venerábiles manus suas, et elevátis óculis in caelum ad te Deum Patrem suum omnipoténtem, tibi grátias agens bene ✠ díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.
+Qui, prídie quam paterétur, ccépit panem in sanctas ac venerábiles manus suas, et elevátis óculis in cælum ad te Deum Patrem suum omnipoténtem, tibi grátias agens bene ✠ díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.
 
 HOC EST ENIM CORPUS MEUM,
 QUOD PRO VIBIS CONFRINGETUR.
@@ -213,7 +213,7 @@ NOVI ET ÆTÉRNI TESTAMÉNTI,
 MYSTERIUM FIDEI:
 QUI PRO VOBIS ET PRO MULTIS EFFUNDÉTUR IN REMISSIÓNEM PECCATÓRUM.
 
-Mandans quoque, et dicens ad eos: Haec quotiescunque feceritis in meam commemorationem facietis, mortem meam praedicabitis, resurrectionem meam annunciabitis, adventum meum sperabitis, donec iterum de coelis veniam ad vos.
+Mandans quoque, et dicens ad eos: Hæc quotiescunque feceritis in meam commemorationem facietis, mortem meam prædicabitis, resurrectionem meam annunciabitis, adventum meum sperabitis, donec iterum de coelis veniam ad vos.
 
 Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, eiúsdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in cælos gloriósæ ascensiónis: offérimus præcláræ maiestáti tuæ de tuis donis ac datis, hóstiam ✠ puram, hóstiam ✠ sanctam, hóstiam ✠ immaculátam, Panem ✠ sanctum vitæ ætérnæ, et Cálicem ✠ salútis perpétuæ.
 

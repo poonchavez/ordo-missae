@@ -36,16 +36,48 @@ Astro builds the collection as a static website. Book texts are stored as Markdo
 
 ## Current collection
 
-| Rite | Language |
-| --- | --- |
-| Novus Ordo | English |
-| Novus Ordo | Latin |
-| Novus Ordo | Chinese |
-| Tridentine Rite | Latin |
-| Anglican Ordinariate Use | English |
-| Ambrosian Rite | Latin |
-| Lyonese Rite | Latin |
-| Sarum Rite | Latin |
+<table class="collection-table" aria-label="Current Mass text collection">
+  <thead>
+    <tr>
+      <th scope="col">Rite</th>
+      <th scope="col">Language</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td data-label="Rite">Novus Ordo</td>
+      <td data-label="Language">English</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Novus Ordo</td>
+      <td data-label="Language">Latin</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Novus Ordo</td>
+      <td data-label="Language">Chinese</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Tridentine Rite</td>
+      <td data-label="Language">Latin</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Anglican Ordinariate Use</td>
+      <td data-label="Language">English</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Ambrosian Rite</td>
+      <td data-label="Language">Latin</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Lyonese Rite</td>
+      <td data-label="Language">Latin</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Sarum Rite</td>
+      <td data-label="Language">Latin</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Mass text credits
 

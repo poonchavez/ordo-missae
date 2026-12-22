@@ -354,7 +354,7 @@ Per ip ✠ sum, et cum ip ✠ so, et in ip ✠ so, est tibi Deo Patri ✠ omnipo
 
 **R.**  Amen.
 
-# Ioann. 1, 1-14
+## Ioann. 1, 1-14
 
 **V.**  Dóminus vobíscum.
 
@@ -370,7 +370,7 @@ Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. In mund
 
 **R.**  Deo grátias.
 
-# Orationes Leonis XIII
+## Orationes Leonis XIII
 
 **V.**  Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Iesus.
 

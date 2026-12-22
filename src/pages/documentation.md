@@ -10,6 +10,7 @@ description: How to read, edit, and build the Ordo Missæ catalog.
   <p class="docs-toc-heading">Table of contents</p>
   <ul>
     <li><a href="#about-this-project">About this project</a></li>
+    <li><a href="#current-collection">Current collection</a></li>
     <li><a href="#technology-stack">Technology stack</a></li>
     <li><a href="#basic-system-requirements">Basic system requirements</a></li>
     <li><a href="#getting-started">Getting started</a></li>
@@ -28,9 +29,24 @@ description: How to read, edit, and build the Ordo Missæ catalog.
 
 **Ordo Missæ** is a digital archive and reference library for preserving and presenting editions of the Order of Holy Mass in the Roman Catholic Latin liturgical tradition.
 
-The collection includes the Ordinary of the Mass in English and Latin according to the Novus Ordo, plus placeholders for Chinese Novus Ordo, Ambrosian, Lyonese, Sarum, Tridentine, and Anglican Ordinariate Use editions. Additional texts can be added later. Each book is arranged for clear reading and reference.
+The site presents complete texts alongside placeholder entries that will later contain additional editions. Each book is organized for clear reading and reference.
 
 Astro builds the collection as a static website. Book texts are stored as Markdown files, separate from the site's layout and styling.
+
+**Live site:** <a href="https://ordo-missae.pages.dev/" target="_blank" rel="noopener noreferrer">ordo-missae.pages.dev</a>
+
+## Current collection
+
+| Edition | Language | Status |
+| --- | --- | --- |
+| Novus Ordo | English | Text available |
+| Novus Ordo | Latin | Text available |
+| Novus Ordo | Chinese | Placeholder |
+| Tridentine Rite | Latin | Text available |
+| Anglican Ordinariate Use | English | Text available |
+| Ambrosian Rite | Latin | Placeholder |
+| Lyonese Rite | Latin | Placeholder |
+| Sarum Rite | Latin | Placeholder |
 
 ## Technology stack
 
@@ -117,12 +133,11 @@ The filename becomes part of the book's URL.
 ```text
 src/
   components/       Shared interface components
-  content/          Texts of the Order of Holy Mass
+  content/          Mass texts and collection frontmatter
   layouts/          Shared page layouts
-  pages/            Homepage, information pages, and book routes
-  styles/           Global styles
+  pages/            Homepage, information pages, and dynamic book routes
 scripts/
-  sync-readme.mjs   Generates README.md from this page
+  sync-readme.mjs   Generates README.md from this documentation
 ```
 
 ## Commands

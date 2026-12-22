@@ -250,7 +250,7 @@ Per ip ✠ sum, et cum ip ✠ so, et in ip ✠ so, est tibi Deo Patri ✠ omnipo
 
 <br>
 
-# Preparatio Communionis
+# Ritus Communionis
 
 ## Pater noster
 

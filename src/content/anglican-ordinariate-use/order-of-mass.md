@@ -164,7 +164,7 @@ whence it shall become for us our spiritual drink.
 Therefore most merciful Father, we humbly pray thee, through Jesus Christ thy Son our Lord, and we ask, that thou accept and bless ✠ these gifts, these offerings, these holy and unblemished sacrifices. We offer them unto thee, first, for thy holy Catholic Church: that
 thou vouchsafe to keep her in peace, to guard, unite, and govern
 her throughout the whole world; together with thy servant Leo our
-Pope, and N. our Bishop, and all the faithful
+Pope, and N. our Bishop (N. our Ordinary), and all the faithful
 guardians of the catholic and apostolic faith.
 
 Remember O Lord, thy servants and handmaids, and all who here around us stand, whose faith is known unto thee

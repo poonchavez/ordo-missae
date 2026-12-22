@@ -1,6 +1,6 @@
 ---
 title: "Anglican Ordinariate Use"
-description: "The Order of Mass according to the Anglican Ordinariate Use of the Moto Propio Anglicanorum Coetibus issued by Pope Benedict XVI on 4th November 2009."
+description: "The Order of Mass according to the Anglican Ordinariate Use from the Divine Worship: The Missal."
 language: "English"
 riteLabel: "Anglican Ordinariate Use"
 edition: ""

@@ -111,7 +111,7 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 <hr>
 <br>
 
-If the Deacon is present:
+<u>If the Deacon is present:</u>
 
 **R.**  Jube domne benedicere.
 
@@ -144,7 +144,7 @@ If the Deacon is present:
 
 *Suscipe clementissime Pater hunc panem, sanctum, ut fiat Unigeniti tui Corpus, in nomine Patris ✠ et Filii et Spiritus Sancti. Amen.*
 
-*De latere Christi exivit sanguis, et aqua pariter. In nomine Patris ✠ et Filii et Spiritus Sancti. Amen.
+*De latere Christi exivit sanguis, et aqua pariter. In nomine Patris ✠ et Filii et Spiritus Sancti. Amen.*
 
 *Suscipe, clementissime Pater, hunc calicem, vinum aqua mixtum, ut fiat Unigeniti tui sanguis. In nomine Patris ✠ et Filii et Spiritus Sancti. Amen.*
 

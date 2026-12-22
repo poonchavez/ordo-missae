@@ -109,6 +109,7 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 **R.**  Glória tibi, Dómine.
 
 <hr>
+<br>
 
 If the Deacon is present:
 
@@ -116,6 +117,7 @@ If the Deacon is present:
 
 **V.**  Dominus sit in corde tuo, et in labiis tuis: ut digne, et competenter annuncies Evangelium suum, in nomine ✠ Patris, et Filii, et Spiritus Sancti. Amen.
 
+<br>
 <hr>
 
 **R.**  Laus tibi, Christe.

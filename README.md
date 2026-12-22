@@ -30,7 +30,7 @@ Astro builds the collection as a static website. Book texts are stored as Markdo
 
 ## Current collection
 
-| Edition | Language|
+| Rite | Language |
 | --- | --- |
 | Novus Ordo | English |
 | Novus Ordo | Latin |

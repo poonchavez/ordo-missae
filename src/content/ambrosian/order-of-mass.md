@@ -108,10 +108,38 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 
 **R.**  Glória tibi, Dómine.
 
+<hr>
+
+If the Deacon is present:
+
 **R.**  Jube domne benedicere.
 
 **V.**  Dominus sit in corde tuo, et in labiis tuis: ut digne, et competenter annuncies Evangelium suum, in nomine ✠ Patris, et Filii, et Spiritus Sancti. Amen.
 
+<hr>
+
 **R.**  Laus tibi, Christe.
 
 *Per evangélica dicta deleántur nostra delícta.*
+
+<br>
+
+# Liturgia Eucharistica
+
+## Antiphona post Evangelium
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo. Kyrie eleison, Kyrie eleison, Kyrie eleison.
+
+**V.**  Pacem habete.
+
+**R.**  Ad te, Domine.
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+*Suscipe clementissime Pater hunc panem, sanctum, ut fiat Unigeniti tui Corpus, in nomine Patris et Filii et Spiritus Sancti. Amen.*
+
+*De latere Christi exivit sanguis, et aqua pariter. In nomine Patris ✠ et Filii et Spiritus Sancti. Amen.*

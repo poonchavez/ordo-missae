@@ -11,6 +11,7 @@
   --gold: #b69a63;
   --line: #d9d2c4;
   --serif: Garamond, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --cjk-serif: "Noto Serif TC", "Noto Serif CJK TC", "Source Han Serif TC", "Songti TC", "PMingLiU", "MingLiU", serif;
 }
 
 * {
@@ -561,6 +562,10 @@ input {
   margin: 0 auto;
   padding: 45px 0 80px;
   animation: fade-in-up 650ms 70ms ease-out both;
+}
+
+.book-page:lang(zh-Hant) {
+  font-family: var(--cjk-serif);
 }
 
 .back-link {

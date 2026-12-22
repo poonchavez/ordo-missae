@@ -49,3 +49,69 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 **V.**  Amen.
 
 **R.**  Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Ioánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater: quia peccávi nimis cogitatióne, verbo et ópere: mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Ioánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum, Deum nostrum.
+
+**V.**  Misereátur vestri omnípotens Deus, et, dimíssis peccátis vestris, perdúcat vos ad vitam ætérnam.
+
+**R.**  Amen.
+
+**V.**  Indulgéntiam, ✠ absolutiónem et remissiónem peccatórum nostrórum tríbuat nobis omnípotens et miséricors Dóminus.
+
+**R.**  Amen.
+
+**V.**  Deus, tu convérsus vivificábis nos.
+
+**R.**  Et plebs tua lætábitur in te.
+
+**V.**  Osténde nobis, Dómine, misericórdiam tuam.
+
+**R.**  Et salutáre tuum da nobis.
+
+**V.**  Dómine, exáudi oratiónem meam.
+
+**R.**  Et clamor meus ad te véniat.
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Orémus.
+
+*Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta sanctórum puris mereámur méntibus introíre. Per Christum, Dóminum nostrum. Amen.*
+
+*Orámus te, Dómine, per mérita Sanctórum tuórum, quorum relíquiæ hic sunt, et ómnium Sanctórum: ut indulgére dignéris ómnia peccáta mea. Amen.*
+
+## Introitus
+
+## Kyrie
+
+**V.**  Kýrie, eléison.
+
+**R.**  Kýrie, eléison.
+
+**V.**  Kýrie, eléison.
+
+**R.**  Christe, eléison.
+
+**V.**  Christe, eléison.
+
+**R.**  Christe, eléison.
+
+**V.**  Kýrie, eléison.
+
+**R.**  Kýrie, eléison.
+
+**V.**  Kýrie, eléison.
+
+## Gloria
+
+**Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Iesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Iesu Christe. Cum Sancto Spíritu ✠ in glória Dei Patris. Amen.**
+
+## Oratio
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Orémus.
+
+**R.**  Amen.

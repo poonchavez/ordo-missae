@@ -47,3 +47,71 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 *Rogo te, altissime Deus Sabaoth, Pater Sancte, ut pro peccatis meis possim intercedere, et adstantibus veniam peccatorum promereri, ac pacificas singulorum hostias immolare.*
 
 *Oramus te, Domine, per merita Sanctorum tuorum, quorum reliquiae hic sunt, et omnium Sanctorum: ut indulgere digneris omnia peccata mea. Amen.*
+
+## Ingressa
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+## Gloria
+
+**Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Iesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Iesu Christe. Cum Sancto Spíritu ✠ in glória Dei Patris. Amen.**
+
+## Kyrie
+
+**V.**  Kýrie, eléison.
+
+**R.**  Kýrie, eléison.
+
+**V.**  Kýrie, eléison.
+
+**R.**  Christe, eléison.
+
+**V.**  Christe, eléison.
+
+**R.**  Christe, eléison.
+
+**V.**  Kýrie, eléison.
+
+**R.**  Kýrie, eléison.
+
+**V.**  Kýrie, eléison.
+
+## Oratio Super Populum
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+<br>
+
+# Liturgia verbi
+
+## Lectio (Prokeimenon)
+
+**R.**  Jube domne benedicere.
+
+**V.**  Prophetica (Apostolica) Lectio sit nobis salutis eruditio.
+
+## Graduale
+
+## Evangelium
+
+*Munda cor meum ac lábia mea, omnípotens Deus, qui lábia Isaíæ Prophétæ cálculo mundásti igníto: ita me tua grata miseratióne dignáre mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum, Dóminum nostrum. Amen.*
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Sequéntia ✠ sancti Evangélii secúndum N.
+
+**R.**  Glória tibi, Dómine.
+
+**R.**  Jube domne benedicere.
+
+**V.**  Dominus sit in corde tuo, et in labiis tuis: ut digne, et competenter annuncies Evangelium suum, in nomine ✠ Patris, et Filii, et Spiritus Sancti. Amen.
+
+**R.**  Laus tibi, Christe.
+
+*Per evangélica dicta deleántur nostra delícta.*

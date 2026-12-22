@@ -5,6 +5,7 @@
   <ul>
     <li><a href="#about-this-project">About this project</a></li>
     <li><a href="#current-collection">Current collection</a></li>
+    <li><a href="#mass-text-credits">Mass text credits</a></li>
     <li><a href="#technology-stack">Technology stack</a></li>
     <li><a href="#basic-system-requirements">Basic system requirements</a></li>
     <li><a href="#getting-started">Getting started</a></li>
@@ -39,6 +40,18 @@ Astro builds the collection as a static website. Book texts are stored as Markdo
 | Ambrosian Rite | Latin | Placeholder |
 | Lyonese Rite | Latin | Placeholder |
 | Sarum Rite | Latin | Placeholder |
+
+## Mass text credits
+
+The following sources are credited for the Mass texts presented in this
+collection:
+
+- [Divinum Officium](https://divinumofficium.com/) — English and Latin Novus
+  Ordo, Tridentine Rite, Ambrosian Rite, and Sarum Rite.
+- [Civitas Dei: Missale Lugdunense](https://civitas-dei.eu/lugdonensis.html) —
+  Lyonese Rite.
+- [天主教香港教區：彌撒禮儀](https://smc.catholic.org.hk/order_of_mass/) —
+  Chinese Novus Ordo.
 
 ## Technology stack
 

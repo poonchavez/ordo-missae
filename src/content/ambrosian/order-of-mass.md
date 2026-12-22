@@ -20,7 +20,7 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 
 ## Confíteor
 
-**V.**  Confiteor Deo omnipotenti, beatae Mariae semper Virgini, beato Michaeli Archangelo, beato Ioanni Baptistae, sanctis Apostolis Petro et Paulo, beato Ambrosio Confessori, omnibus Sanctis, et vobis, fratres: quia peccavi nimis cogitatione, verbo et opere, mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper virginem, beatum Michaelem Archangelum, beatum Ioannem Baptistam, sanctos Apostolos Petrum et Paulum, beatum Ambrosium Confessorem, omnes Sanctos, et vos, fratres, orare pro me ad Dominum Deum nostrum.
+**V.**  Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, beáto Ambrósio Confessóri, ómnibus Sanctis, et vobis, fratres, quia peccávi nimis cogitatióne, verbo et opere: mea culpa, mea culpa, mea máxima culpa. Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, beátum Ambrósium Confessórem, omnes Sanctos, et vos, fratres, orare pro me ad Dóminum, Deum nostrum.
 
 **R.**  Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis, perdúcat te ad vitam ætérnam.
 

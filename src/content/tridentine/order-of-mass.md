@@ -252,6 +252,8 @@ Per ip ✠ sum, et cum ip ✠ so, et in ip ✠ so, est tibi Deo Patri ✠ omnipo
 
 # Preparatio Communionis
 
+## Pater noster
+
 **V.**  Orémus: Præcéptis salutáribus móniti, et divína institutióne formáti audémus dícere: Pater noster, qui es in cælis. Sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem:
 
 **R.**  Sed líbera nos a malo.
@@ -269,6 +271,8 @@ Per ip ✠ sum, et cum ip ✠ so, et in ip ✠ so, est tibi Deo Patri ✠ omnipo
 **V.**  Pax Dómini sit semper vobíscum.
 
 **R.**  Et cum spíritu tuo.
+
+## Agnus Dei
 
 *Hæc commíxtio, et consecrátio Córporis et Sánguinis Dómini nostri Iesu Christi, fiat accipiéntibus nobis in vitam ætérnam. Amen.*
 

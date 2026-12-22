@@ -30,16 +30,16 @@ Astro builds the collection as a static website. Book texts are stored as Markdo
 
 ## Current collection
 
-| Edition | Language | Status |
-| --- | --- | --- |
-| Novus Ordo | English | Text available |
-| Novus Ordo | Latin | Text available |
-| Novus Ordo | Chinese | Placeholder |
-| Tridentine Rite | Latin | Text available |
-| Anglican Ordinariate Use | English | Text available |
-| Ambrosian Rite | Latin | Placeholder |
-| Lyonese Rite | Latin | Placeholder |
-| Sarum Rite | Latin | Placeholder |
+| Edition | Language|
+| --- | --- |
+| Novus Ordo | English |
+| Novus Ordo | Latin |
+| Novus Ordo | Chinese |
+| Tridentine Rite | Latin |
+| Anglican Ordinariate Use | English |
+| Ambrosian Rite | Latin |
+| Lyonese Rite | Latin |
+| Sarum Rite | Latin |
 
 ## Mass text credits
 
@@ -50,7 +50,7 @@ collection:
   Ordo, Tridentine Rite, Ambrosian Rite, and Sarum Rite.
 - [Civitas Dei: Missale Lugdunense](https://civitas-dei.eu/lugdonensis.html) —
   Lyonese Rite.
-- [天主教香港教區：彌撒禮儀](https://smc.catholic.org.hk/order_of_mass/) —
+- [彌撒程序及經文：聖瑪加利大堂](https://smc.catholic.org.hk/order_of_mass/) —
   Chinese Novus Ordo.
 
 ## Technology stack

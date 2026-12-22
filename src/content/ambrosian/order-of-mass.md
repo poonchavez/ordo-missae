@@ -204,6 +204,7 @@ Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, bene ✠ díctam, adscríp �
 Qui, prídie quam paterétur, ccépit panem in sanctas ac venerábiles manus suas, et elevátis óculis in caelum ad te Deum Patrem suum omnipoténtem, tibi grátias agens bene ✠ díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.
 
 HOC EST ENIM CORPUS MEUM,
+QUOD PRO VIBIS CONFRINGETUR.
 
 Símili modo, postquam cenátum est, accipiens Calicem, elevavit oculos ad cælos ad te Deum Patrem suum omnipotentem: item tibi grátias agens bene ✠ díxit, dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes.
 
@@ -229,3 +230,111 @@ Per quem hæc ómnia, Dómine, semper bona creas, sanctí ✠ ficas, viví ✠ f
 **V.**  Et est tibi Deo Patri omnipotenti ex ✠ ipso, et per ✠ ipsum, et in ✠ ipso, omnis honor, virtus, laus, et gloria, ✠ imperium, ✠ perpetuitas et ✠ potestas, in unitate Spiritus Sancti, per infinita ómnia sæcula sæculórum.
 
 **R.**  Amen.
+
+## Fractio
+
+*Corpus tuum frangitur, Christe, Calix benedicitur.*
+
+*Sanguis tuus sit nobis semper ad vitam, et ad salvandas animas, Deus noster.*
+
+*Commixtio ✠ consecrati Corporis et Sanguinis Domini nostri Iesu Christi nobis edentibus et sumentibus proficiat ad vitam et gaudium sempiternum.*
+
+# Ritus Communionis
+
+## Pater noster
+
+**V.**  Orémus: Præcéptis salutáribus móniti, et divína institutióne formáti audémus dícere: Pater noster, qui es in cælis. Sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie. Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem:
+
+**R.**  Sed líbera nos a malo.
+
+**V.**  Líbera nos, quǽsumus, Dómine, ab ómnibus malis, prætéritis, præséntibus et futúris: et intercedénte beáta et gloriósa semper Vírgine Dei Genetríce María, cum beátis Apóstolis tuis Petro et Paulo, atque Andréa, et beato Ambrosio Confessori tuo et Pontifici,, et ómnibus Sanctis, da propítius pacem in diébus nostris: ut, ope misericórdiæ tuæ adiúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri.
+
+**R.**  Amen.
+
+**V.**  Pax et communicatio Dómini nostri Iesu Christi sit semper vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Offerte vobis pacem.
+
+**R.**  Deo gratias.
+
+*Dómine Iesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis: ne respícias peccáta mea, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris: Qui vivis et regnas Deus per ómnia sǽcula sæculórum. Amen.*
+
+*Dómine Iesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas.*
+
+*Percéptio Córporis tui, Dómine Iesu Christe, quod ego indígnus súmere præsúmo, non mihi provéniat in iudícium et condemnatiónem: sed pro tua pietáte prosit mihi ad tutaméntum mentis et córporis, et ad medélam percipiéndam: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. Amen.*
+
+## Communio
+
+*Panem cæléstem accípiam, et nomen Dómini invocábo.*
+
+*Dómine, non sum dignus, ut intres sub téctum meum, sed tantum dic verbo, et sanábitur ánima mea.*
+
+*Dómine, non sum dignus, ut intres sub téctum meum, sed tantum dic verbo, et sanábitur ánima mea.*
+
+*Dómine, non sum dignus, ut intres sub téctum meum, sed tantum dic verbo, et sanábitur ánima mea.*
+
+*Corpus Dómini nostri Iesu Christi custódiat ánimam meam in vitam ætérnam. Amen.*
+
+*Quid retríbuam Dómino pro ómnibus, quæ retríbuit mihi? Cálicem salutáris accípiam, et nomen Dómini invocábo. Laudans invocábo Dóminum, et ab inimícis meis salvus ero.*
+
+*Sanguis Dómini nostri Iesu Christi custódiat ánimam meam in vitam ætérnam. Amen.*
+
+**V.**  Corpus Christi.
+
+**R.**  Deo grátias.
+
+## Transitorium
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+## Postcommunio
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo. Kyrie eleison, Kyrie eleison, Kyrie eleison.
+
+**V.**  Orémus.
+
+**R.**  Amen.
+
+# Ritus Conclusionis
+
+## Benedictio
+
+**V.**  Benedicat et exaudiat nos Deus.
+
+**R.**  Amen.
+
+**V.**  Procedamus cum pace.
+
+**R.**  In nomine Christi.
+
+**V.**  Benedicamus Domino.
+
+**R.**  Deo grátias.
+
+*Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium, quod óculis tuæ maiestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus, pro quibus illud óbtuli, sit, te miseránte, propitiábile. Per Christum, Dóminum nostrum. Amen.*
+
+**V.**  Benedícat vos omnípotens Deus, Pater, et Fílius, ✠ et Spíritus Sanctus.
+
+**R.**  Amen.
+
+## Ioann. 1, 1-14
+
+**V.**  Dóminus vobíscum.
+
+**R.**  Et cum spíritu tuo.
+
+**V.**  Inítium ✠ sancti Evangélii secúndum Ioánnem.
+
+**R.**  Glória tibi, Dómine.
+
+*In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est: in ipso vita erat, et vita erat lux hóminum: et lux in ténebris lucet, et ténebræ eam non comprehendérunt.
+Fuit homo missus a Deo, cui nomen erat Ioánnes. Hic venit in testimónium, ut testimónium perhibéret de lúmine, ut omnes créderent per illum. Non erat ille lux, sed ut testimónium perhibéret de lúmine.
+Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. In mundo erat, et mundus per ipsum factus est, et mundus eum non cognóvit. In própria venit, et sui eum non recepérunt. Quotquot autem recepérunt eum, dedit eis potestátem fílios Dei fíeri, his, qui credunt in nómine eius: qui non ex sanguínibus, neque ex voluntáte carnis, neque ex voluntáte viri, sed ex Deo nati sunt. Et Verbum caro factum est, et habitávit in nobis: et vídimus glóriam eius, glóriam quasi Unigéniti a Patre, plenum grátiæ et veritátis.*
+
+**R.**  Deo grátias.

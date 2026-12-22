@@ -202,7 +202,7 @@ In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.
 
 **Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus, qui venit in nómine Dómini. Hosánna in excélsis.**
 
-<br
+<br>
 
 # Canon Romanus
 

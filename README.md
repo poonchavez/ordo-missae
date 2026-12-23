@@ -10,6 +10,7 @@
     <li><a href="#basic-system-requirements">Basic system requirements</a></li>
     <li><a href="#getting-started">Getting started</a></li>
     <li><a href="#adding-or-editing-book-content">Adding or editing book content</a></li>
+    <li><a href="#contributing-and-collaborating">Contributing and collaborating</a></li>
     <li><a href="#project-structure">Project structure</a></li>
     <li><a href="#commands">Commands</a></li>
     <li><a href="#readme-synchronization">README synchronization</a></li>
@@ -164,6 +165,21 @@ edition: "English edition"
 Write the book text below the closing `---`. Markdown headings and paragraphs
 structure the content; leave a blank line between paragraphs for clear spacing.
 The filename becomes part of the book's URL.
+
+## Contributing and collaborating
+
+Contributions are welcome, including Mass texts, source and edition details,
+corrections, translations, documentation, and improvements to the website.
+For a question or proposed change, open a GitHub issue; for a direct
+contribution, submit a pull request to the repository.
+
+Add or edit book texts in the appropriate `src/content/` collection. See the
+[book content guide](#adding-or-editing-book-content) for the required
+frontmatter and file format. Please include the source and edition details for
+contributed texts, and ensure you have permission to share them.
+
+Before submitting code or content changes, run `npm run build` and include
+relevant context in your pull request so the changes can be reviewed.
 
 ## Project structure
 

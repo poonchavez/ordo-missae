@@ -87,3 +87,50 @@ edition: ""
 **V.**  Benedetto sei tu, Signore, Dio dell'universo: dalla tua bontà abbiamo ricevuto questo pane frutto della terra e del lavoro dell'uomo; lo presentiamo a te, perché diventi per noi cibo di vita eterna.
 
 **R.**  Benedetto nei secoli il Signore.
+
+**V.**  Benedetto sei tu, Signore, Dio dell'universo: dalla tua bontà abbiamo ricevuto questo vino, frutto della terra, e del lavoro dell'uomo; lo presentiamo a te, perché diventi per noi bevanda di salvezza.
+
+**R.**  Benedetto nei secoli il Signore.
+
+**V.**  Pregate, fratelli, perché il mio e vostro sacrificio sia gradito a Dio, Padre onnipotente.
+
+**R.**  Il Signore riceva dalle tue mani questo sacrificio a lode e gloria del suo nome, per il bene nostro e di tutta la sua santa Chiesa.
+
+## Orazione sulle offerte
+
+**R.**  Amen.
+
+## Prefazio
+
+**V.**  Il Signore sia con voi.
+
+**R.**  E con il tuo spirito.
+
+**V.**  In alto i nostri cuori.
+
+**R.**  Sono rivolti al Signore.
+
+**V.**  Rendiamo grazie al Signore, nostro Dio.
+
+**R.**  É cosa buona e giusta.
+
+**Santo, Santo, Santo il Signore Dio dell'universo. I cieli e la terra sono pieni della tua gloria. Osanna nell'alto dei cieli. Benedetto colui che viene nel nome del Signore. Osanna nell'alto dei cieli.**
+
+<br>
+
+# Canone Romano
+
+Padre clementissimo,
+noi ti supplichiamo e ti chiediamo
+per Gesù Cristo, tuo Figlio e nostro Signore,
+di accettare questi doni,
+di benedire queste offerte,
+questo santo e immacolato sacrificio.
+Noi te l'offriamo anzitutto
+per la tua Chiesa santa e cattolica,
+perché tu le dia pace e la protegga,
+la raccolga nell'unità e la governi su tutta la terra,
+con il tuo servo il nostro Papa Leone,
+il nostro Vescovo N.,
+e con tutti quelli che custodiscono la fede cattolica,
+trasmessa dagli Apostoli.

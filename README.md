@@ -168,18 +168,41 @@ The filename becomes part of the book's URL.
 
 ## Contributing and collaborating
 
-Contributions are mostly welcome, including the Mass texts, source and edition details,
+Contributions are welcome, including Mass texts, source and edition details,
 corrections, translations, documentation, and improvements to the website.
 For a question or proposed change, please open a GitHub issue; for a direct
 contribution, submit a pull request to the repository.
+
+You can contribute from your local machine by forking the repository on
+[GitHub](https://github.com/poonchavez/ordo-missae/fork), then cloning your
+fork. A fork lives in your GitHub account; cloning it creates a working copy
+on your computer:
+
+```sh
+git clone https://github.com/YOUR-USERNAME/ordo-missae.git
+cd ordo-missae
+git switch -c my-contribution
+npm ci
+```
 
 Add or edit book texts in the appropriate `src/content/` collection. See the
 [book content guide](#adding-or-editing-book-content) for the required
 frontmatter and file format. Please include the source and edition details for
 contributed texts, and ensure you have permission to share them.
 
-Before submitting code or content changes, run `npm run build` and include
-relevant context in your pull request so the changes can be reviewed.
+Before submitting code or content changes, run `npm run build`, then commit and
+push your branch:
+
+```sh
+npm run build
+git add path/to/changed-files
+git commit -m "Describe your contribution"
+git push -u origin my-contribution
+```
+
+Open a pull request from your fork's branch to the `main` branch of the
+[original repository](https://github.com/poonchavez/ordo-missae). Include
+relevant context so the changes can be reviewed.
 
 ## Project structure
 

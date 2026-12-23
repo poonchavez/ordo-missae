@@ -287,3 +287,39 @@ Tu che vivi e regni nei secoli dei secoli.
 **R.**  E con il tuo spirito.
 
 ## Agnus Dei
+
+**Agnello di Dio, che togli i peccati del mondo, abbi pietà di noi.**
+**Agnello di Dio, che togli i peccati del mondo, abbi pietà di noi.**
+**Agnello di Dio, che togli i peccati del mondo, dona a noi la pace.**
+
+*Signore Gesù Cristo, figlio di Dio vivo, che per volontà del Padre e con l’opera dello Spirito Santo morendo hai dato la vita al mondo, per il Santo mistero del tuo Corpo e del tuo Sangue, liberami da ogni colpa e da ogni male, fa che sia sempre fedele alla tua legge e non sia mai separato da Te.*
+
+**V.**  Ecco l'Agnello di Dio, ecco colui che togile i peccati del mondo. Beati gli invitati alla cene dell'Angelo.
+
+**R.**  O Signore, non sono degno di partecipare alla tua mensa: ma di' soltanto una parola e io sarò salvato.
+
+**V.**  Il Corpo di Cristo.
+
+**R.**  Amen.
+
+## Orazione dopo comunione
+
+**V.**  Preghiamo.
+
+**R.**  Amen.
+
+<br>
+
+# Riti di Concliuzione
+
+**V.**  Il Signore sia con voi.
+
+**R.**  E con il tuo spirito.
+
+**V.**  Vi benedica Dio onnipotente, Padre e Figlio e Spirito Santo.
+
+**R.**  Amen.
+
+**V.**  La Messa é finita: andate in pace.
+
+**R.**  Rendiamo grazie a Dio.

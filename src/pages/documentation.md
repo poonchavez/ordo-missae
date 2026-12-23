@@ -95,6 +95,7 @@ collection:
   Lyonese Rite.
 - [彌撒程序及經文：聖瑪加利大堂](https://smc.catholic.org.hk/order_of_mass/) —
   Chinese Novus Ordo.
+- [Rito della Messa - www.maranatha.it](https://www.maranatha.it/RitoMessa/messapage.htm) - Italian Novus Ordo
 
 ## Technology stack
 

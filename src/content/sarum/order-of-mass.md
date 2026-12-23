@@ -254,8 +254,6 @@ Per ip ✠ sum, et cum ip ✠ so, et in ip ✠ so, est tibi Deo Patri ✠ omnipo
 
 ## Agnus Dei
 
-## Agnus Dei
-
 **Agnus Dei, qui tollis peccáta mundi: miserére nobis.**
 **Agnus Dei, qui tollis peccáta mundi: miserére nobis.**
 **Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.**

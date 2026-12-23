@@ -254,3 +254,19 @@ fai vivere, benedici e doni al mondo ogni bene.
 **V.**  Per Cristo, con Cristo e in Cristo a te, Dio Padre onnipotente nell'unità dello Spirito Santo ogni onore e gloria per tutti i secoli dei secoli.
 
 **R.**  Annunziamo la tua morte, Signore, proclamiamo la tua risurrezione, nell'attesa della tua venuta.
+
+<br>
+
+# Riti di Comunione
+
+**V.**  Obbedienti alla parola del Salvatore e formati al suo divino insegnamento, osiamo dire:
+
+**Padre nostro, che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra. Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come noi li rimettiamo ai nostri debitori, e non ci indurre in tentazione, ma liberaci dal male.**
+
+**V.**  Liberaci, o Signore, da tutti i mali, 
+concedi la pace ai nostri giorni; 
+e con l'aiuto della tua misericordia, 
+vivremo sempre liberi dal peccato e sicuri da ogni turbamento, nell'attesa che si compia la beata speranza, 
+e venga il nostro Salvatore Gesù Cristo.
+
+**R.**  Tuo é il regno, tua la potenza e la gloria nei secoli.

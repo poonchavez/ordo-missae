@@ -134,3 +134,123 @@ con il tuo servo il nostro Papa Leone,
 il nostro Vescovo N.,
 e con tutti quelli che custodiscono la fede cattolica,
 trasmessa dagli Apostoli.
+
+Ricordati, Signore, dei tuoi fedeli.
+Ricordati di tutti i presenti,
+dei quali conosci la fede e la devozione:
+per loro ti offriamo anch'essi ti offrono
+questo sacrificio di lode,
+innalzano la preghiera a te, Dio eterno, vivo e vero,
+per ottenere a sé e ai loro cari
+redenzione, sicurezza di vita e salute.
+
+In comunione con tutta la Chiesa,
+ricordiamo e veneriamo anzitutto
+la gloriosa e sempre vergine Maria,
+Madre del nostro Dio e Signore Gesù Cristo,
+san Giuseppe, suo sposo,
+i santi apostoli e martiri:
+Pietro e Paolo, Andrea, Giacomo, Giovanni,
+Tommaso, Giacomo, Filippo, Bartolomeo,
+Matteo, Simone e Taddeo,
+Lino, Cleto, Clemente, Sisto,
+Cornelio e Cipriano, Lorenzo, Crisogono,
+Giovanni e Paolo, Cosma e Damiano, e tutti i santi;
+per i loro meriti e le loro preghiere
+donaci sempre aiuto e protezione. Per Cristo nostro Signore. Amen.
+
+Accetta con benevolenza, o Signore,
+l'offerta che ti presentiamo
+noi tuoi ministri e tutta la tua famiglia:
+disponi nella tua pace i nostri giorni,
+salvaci dalla dannazione eterna,
+e accoglici nel gregge degli eletti. Per Cristo nostro Signore. Amen.
+
+Santifica, o Dio, questa offerta
+con la potenza della tua benedizione,
+e degnati di accettarla a nostro favore,
+in sacrificio spirituale e perfetto,
+perché diventi per noi il corpo e il sangue
+del tuo amatissimo Figlio,
+il Signore nostro Gesù Cristo.
+
+La vigilia della sua passione,
+egli prese il pane nelle sue mani sante e venerabili,
+e alzando gli occhi al cielo a te
+Dio Padre suo onnipotente,
+rese grazie con la preghiera di benedizione,
+spezzò il pane, lo diede ai suoi discepoli, e disse:
+
+PRENDETE, E MANGIATENE TUTTI:
+QUESTO È IL MIO CORPO,
+OFFERTO IN SACRIFICO PER VOI.
+
+Allo stesso modo, dopo aver cenato, prese questo glorioso calice
+nelle sue mani sante e venerabili,
+ti rese grazie con la preghiera di benedizione,
+lo diede ai suoi discepoli, e disse:
+
+PREDENTE, E BENETENE TUTTI:
+QUESTO È IL CALICE DEL MIO SANGUE,
+PER LA NUOVA ED ETERNA ALLEANZA,
+VERSATO PER VIO E PER TUTTI,
+IN REMISSIONE DEI PECCATI.
+FATE QUESTO IN MEMORIA DI ME.
+
+**V.**  Mistero della fede.
+
+**R.**  Annunziamo la tua morte, Signore, proclamiamo la tua risurrezione, nell'attesa della tua venuta.
+
+In questo sacrificio, o Padre,
+noi tuoi ministri e il tuo popolo santo
+celebriamo il memoriale della beata passione,
+della risurrezione dai morti
+e della gloriosa ascensione al cielo
+del Cristo tuo Figlio e nostro Signore;
+e offriamo alla tua maestà divina,
+tra i doni che ci hai dato,
+la vittima pura, santa e immacolata,
+pane santo della vita eterna e calice dell'eterna salvezza.
+   
+
+Volgi sulla nostra offerta
+il tuo sguardo sereno e benigno,
+come hai voluto accettare i doni di Abele, il giusto,
+il sacrificio di Abramo, nostro padre nella fede,
+e l'oblazione pura e santa di Melchisedech,
+tuo sommo sacerdote.
+
+Ti supplichiamo, Dio onnipotente:
+fa' che questa offerta, per le mani del tuo angelo santo,
+sia portata sull'altare del cielo
+davanti alla tua maestà divina,
+perché su tutti noi che partecipiamo di questo altare,
+comunicando al santo mistero del corpo e sangue del tuo Figlio,
+scenda la pienezza di ogni grazia e benedizione del cielo. Per Cristo nostro Signore. Amen.
+   
+
+Ricordati, o Signore, dei tuoi fedeli,
+che ci hanno preceduto con il segno della fede
+e dormono il sonno della pace.
+Dona loro, Signore, e a tutti quelli che riposano in Cristo,
+la beatitudine, la luce e la pace. Per Cristo nostro Signore. Amen.
+
+Anche a noi, tuoi ministri, peccatori,
+ma fiduciosi nella tua infinita misericordia,
+concedi, o Signore,
+di aver parte nella comunità
+dei tuoi santi apostoli e martiri:
+Giovanni, Stefano, Mattia, Barnaba, Ignazio, Alessandro, Marcellino e Pietro,
+Felicita, Perpetua, Agata, Lucia,
+Agnese, Cecilia, Anastasia, e tutti i santi:
+ammettici a godere della loro sorte beata
+non per i nostri meriti,
+ma per la ricchezza del tuo perdono.
+
+Per Cristo nostro Signore
+tu, o Dio, crei e santifichi sempre,
+fai vivere, benedici e doni al mondo ogni bene.
+
+**V.**  Per Cristo, con Cristo e in Cristo a te, Dio Padre onnipotente nell'unità dello Spirito Santo ogni onore e gloria per tutti i secoli dei secoli.
+
+**R.**  Annunziamo la tua morte, Signore, proclamiamo la tua risurrezione, nell'attesa della tua venuta.

@@ -6,9 +6,9 @@ description: How Ordo Missæ handles information when you use this website.
 
 # Privacy Policy
 
-**Effective date: 23 December 2026**
+**Effective date: 23th December 2026 (Wednesday)**
 
-Ordo Missæ is a static reference website. This policy explains what information
+Ordo Missæ is a static reference and online database website. This policy explains what information
 may be handled when you visit the site.
 
 ## Information collected by the site
@@ -36,4 +36,4 @@ may also process that information.
 
 This policy may be updated if the site's features or hosting arrangements
 change. The effective date above will be revised when that happens. For
-questions, contact [poonlhchavez@gmail.com](mailto:poonlhchavez@gmail.com).
+questions, contact the developer and webmaster at [poonlhchavez@gmail.com](mailto:poonlhchavez@gmail.com).

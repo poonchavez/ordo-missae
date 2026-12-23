@@ -316,7 +316,7 @@ Tu che vivi e regni nei secoli dei secoli.
 
 **R.**  E con il tuo spirito.
 
-**V.**  Vi benedica Dio onnipotente, Padre e Figlio e Spirito Santo.
+**V.**  Vi benedica Dio onnipotente, Padre, e Figlio, ✠ e Spirito Santo.
 
 **R.**  Amen.
 

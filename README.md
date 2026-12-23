@@ -168,9 +168,9 @@ The filename becomes part of the book's URL.
 
 ## Contributing and collaborating
 
-Contributions are welcome, including Mass texts, source and edition details,
+Contributions are mostly welcome, including the Mass texts, source and edition details,
 corrections, translations, documentation, and improvements to the website.
-For a question or proposed change, open a GitHub issue; for a direct
+For a question or proposed change, please open a GitHub issue; for a direct
 contribution, submit a pull request to the repository.
 
 Add or edit book texts in the appropriate `src/content/` collection. See the

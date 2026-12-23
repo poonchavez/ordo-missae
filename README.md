@@ -87,6 +87,7 @@ collection:
   Ordo, Tridentine Rite, Ambrosian Rite, and Sarum Rite.
 - [Civitas Dei: Missale Lugdunense](https://civitas-dei.eu/lugdonensis.html) —
   Lyonese Rite.
+- [The Order of Mass - https://ordinariateexpats.wordpress.com/](https://ordinariateexpats.wordpress.com/wp-content/uploads/2015/12/divine-worship-ordo-missae-as-in-the-missal-2015.pdf) - Anglican Ordinatiate use
 - [彌撒程序及經文：聖瑪加利大堂](https://smc.catholic.org.hk/order_of_mass/) —
   Chinese Novus Ordo.
 - [Rito della Messa - www.maranatha.it](https://www.maranatha.it/RitoMessa/messapage.htm) - Italian Novus Ordo

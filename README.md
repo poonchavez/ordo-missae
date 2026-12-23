@@ -49,6 +49,10 @@ Astro builds the collection as a static website. Book texts are stored as Markdo
     </tr>
     <tr>
       <td data-label="Rite">Novus Ordo</td>
+      <td data-label="Language">Italian</td>
+    </tr>
+    <tr>
+      <td data-label="Rite">Novus Ordo</td>
       <td data-label="Language">Chinese</td>
     </tr>
     <tr>
@@ -142,6 +146,7 @@ Book files are organized by collection:
 
 - `src/content/novusordo-eng/` contains the English-Novus Ordo Ordinary of Mass.
 - `src/content/novusordo-lat/` contains the Latin-Novus Ordo Ordinary of Mass.
+- `src/content/novusordo-ita/` contains the Italian-Novus Ordo Ordinary of Mass placeholder.
 - `src/content/novusordo-chi/` contains the Chinese Novus Ordo placeholder.
 - `src/content/tridentine/` contains the Tridentine Rite placeholder; its text is to be added.
 - `src/content/anglican-ordinariate-use/` contains the Anglican Ordinariate Use placeholder; its text is to be added.

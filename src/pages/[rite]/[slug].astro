@@ -6,6 +6,7 @@ export async function getStaticPaths() {
   const books = [
     ...(await getCollection("novusordo-eng")),
     ...(await getCollection("novusordo-lat")),
+    ...(await getCollection("novusordo-ita")),
     ...(await getCollection("novusordo-chi")),
     ...(await getCollection("tridentine")),
     ...(await getCollection("anglican-ordinariate-use")),
@@ -28,7 +29,10 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
 ---
 
 <SiteLayout title={`${book.data.title} — Ordo Missæ`} description={book.data.description}>
-  <main class="book-page" lang={book.data.language === "Chinese" ? "zh-Hant" : undefined}>
+  <main
+    class="book-page"
+    lang={book.data.language === "Chinese" ? "zh-Hant" : book.data.language === "Italian" ? "it" : undefined}
+  >
     <a class="back-link" href={baseUrl}>&#x2190;&#xFE0E; All books</a>
     <div class="book-page-heading">
       <p class="eyebrow">{book.data.riteLabel} · {book.data.language}</p>

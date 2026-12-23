@@ -5,6 +5,7 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 
 const englishBooks = await getCollection("novusordo-eng");
 const latinBooks = await getCollection("novusordo-lat");
+const italianBooks = await getCollection("novusordo-ita");
 const chineseBooks = await getCollection("novusordo-chi");
 const tridentineBooks = await getCollection("tridentine");
 const anglicanOrdinariateBooks = await getCollection("anglican-ordinariate-use");
@@ -14,6 +15,7 @@ const sarumBooks = await getCollection("sarum");
 const books = [
   ...englishBooks,
   ...latinBooks,
+  ...italianBooks,
   ...chineseBooks,
   ...tridentineBooks,
   ...anglicanOrdinariateBooks,

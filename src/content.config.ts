@@ -26,6 +26,14 @@ const novusOrdoLatin = defineCollection({
   schema: bookSchema,
 });
 
+const novusOrdoItalian = defineCollection({
+  loader: glob({
+    pattern: "**/*.{md,mdx}",
+    base: "./src/content/novusordo-ita",
+  }),
+  schema: bookSchema,
+});
+
 const tridentine = defineCollection({
   loader: glob({
     pattern: "**/*.{md,mdx}",
@@ -77,6 +85,7 @@ const sarum = defineCollection({
 export const collections = {
   "novusordo-eng": novusOrdoEnglish,
   "novusordo-lat": novusOrdoLatin,
+  "novusordo-ita": novusOrdoItalian,
   "novusordo-chi": novusOrdoChinese,
   tridentine,
   "anglican-ordinariate-use": anglicanOrdinariateUse,

@@ -259,6 +259,8 @@ fai vivere, benedici e doni al mondo ogni bene.
 
 # Riti di Comunione
 
+## Pater noster
+
 **V.**  Obbedienti alla parola del Salvatore e formati al suo divino insegnamento, osiamo dire:
 
 **Padre nostro, che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra. Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come noi li rimettiamo ai nostri debitori, e non ci indurre in tentazione, ma liberaci dal male.**
@@ -270,3 +272,18 @@ vivremo sempre liberi dal peccato e sicuri da ogni turbamento, nell'attesa che s
 e venga il nostro Salvatore Gesù Cristo.
 
 **R.**  Tuo é il regno, tua la potenza e la gloria nei secoli.
+
+**V.**  Signore Gesù Cristo, che hai detto ai tuoi apostoli: 
+"Vi lascio la pace, vi do la mia pace", 
+non guardare ai nostri peccati, 
+ma alla fede della tua Chiesa, 
+e donale unita e pace secondo la tua volontà. 
+Tu che vivi e regni nei secoli dei secoli.
+
+**R.**  Amen.
+
+**V.**  La pace del Signore sia sempre con voi.
+
+**R.**  E con il tuo spirito.
+
+## Agnus Dei

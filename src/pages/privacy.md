@@ -35,5 +35,4 @@ may also process that information.
 ## Changes and questions
 
 This policy may be updated if the site's features or hosting arrangements
-change. The effective date above will be revised when that happens. For
-questions, contact the developer and webmaster at [poonlhchavez@gmail.com](mailto:poonlhchavez@gmail.com).
+change. The effective date above will be revised when that happens. For any questions, please contact the developer and webmaster at [poonlhchavez@gmail.com](mailto:poonlhchavez@gmail.com).

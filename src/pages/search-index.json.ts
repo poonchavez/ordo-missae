@@ -3,11 +3,13 @@ import type { APIRoute } from "astro";
 import aboutPage from "./about.md?raw";
 import contactPage from "./contact.md?raw";
 import documentationPage from "./documentation.md?raw";
+import donatePage from "./donate.md?raw";
 
 const pageDocuments = [
   { title: "About", href: "about/", source: aboutPage },
   { title: "Documentation", href: "documentation/", source: documentationPage },
   { title: "Contact", href: "contact/", source: contactPage },
+  { title: "Donate", href: "donate/", source: donatePage },
 ];
 
 const markdownToText = (markdown: string) =>

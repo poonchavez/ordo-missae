@@ -273,4 +273,4 @@ started manually from the repository's Actions tab.
 
 ## License
 
-This project is released under the MIT License. See [`LICENSE`](./LICENSE).
+This project is released under the MIT License. For more please see [`LICENSE`](./LICENSE).

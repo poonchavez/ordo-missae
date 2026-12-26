@@ -89,7 +89,7 @@ Astro builds the collection as a static website. Book texts are stored as Markdo
 The following sources are credited for the Mass texts presented in this
 collection:
 
-- [**Divinum Officium**](https://divinumofficium.com/) — English and Latin Novus
+- [**Divinum Officium: Sancta Missa Comparation**](https://divinumofficium.com/) — English and Latin Novus
   Ordo, Tridentine Rite, Ambrosian Rite, and Sarum Rite.
 - [**Civitas Dei: Missale Lugdunense**](https://civitas-dei.eu/lugdonensis.html) —
   Lyonese Rite.

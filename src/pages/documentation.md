@@ -29,11 +29,13 @@ description: How to read, edit, and build the Ordo Missæ catalog.
 
 ## About this project
 
-**Ordo Missæ** is a digital archive website and reference library for preserving and presenting editions of the Order of Holy Mass in the Roman Catholic Latin rite liturgical tradition.
+**Ordo Missæ** is a digital archive website and reference library dedicated to preserving, documenting, and presenting editions of the Order of Holy Mass within the Roman Catholic Latin Rite liturgical tradition. The project aims to bring together liturgical texts from different editions and historical periods in a single, accessible digital collection, providing a resource for the study, consultation, and appreciation of the Roman Rite.
 
-The website presents complete texts alongside placeholder entries that will later contain additional editions. Each book is organized for clear reading and reference.
+The website provides complete liturgical texts alongside placeholder entries for additional books and editions that will be added to the collection in the future. Each book is presented in a structured and consistent format, with an emphasis on readability, accessibility, and ease of reference. The collection is intended to grow progressively as further editions and resources are digitized and incorporated.
 
-Astro builds the collection as a static website. Book texts are stored as Markdown files, separate from the site's layout and styling.
+Built with Astro, the website uses a static site architecture to deliver a lightweight, fast, and accessible browsing experience. All book contents are maintained as individual Markdown files, independently of the website's layout and styling. This separation of content and presentation makes the collection easier to maintain, update, and expand while ensuring consistency throughout the archive.
+
+Through this approach, Ordo Missæ seeks to establish a growing digital repository of the liturgical heritage of the Roman Catholic Church, making the texts of the Order of Holy Mass more readily accessible to clergy, liturgical scholars, researchers, and the wider Catholic community.
 
 ## Current collection
 
